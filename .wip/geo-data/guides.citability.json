@@ -1,0 +1,64 @@
+{
+ "url": "https://advaasthavishwakarma.in/guides/",
+ "total_blocks_analyzed": 1,
+ "average_citability_score": 43,
+ "optimal_length_passages": 0,
+ "grade_distribution": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 1,
+  "F": 0
+ },
+ "top_5_citable": [
+  {
+   "heading": "Taking a matter to the High Court of Uttarakhand at Nainital",
+   "word_count": 25,
+   "total_score": 43,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 20,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "How matters reach the High Court of Uttarakhand at Nainital, how to check case status and cause lists online, and which documents are usually relevant."
+  }
+ ],
+ "bottom_5_citable": [
+  {
+   "heading": "Taking a matter to the High Court of Uttarakhand at Nainital",
+   "word_count": 25,
+   "total_score": 43,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 20,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "How matters reach the High Court of Uttarakhand at Nainital, how to check case status and cause lists online, and which documents are usually relevant."
+  }
+ ],
+ "all_blocks": [
+  {
+   "heading": "Taking a matter to the High Court of Uttarakhand at Nainital",
+   "word_count": 25,
+   "total_score": 43,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 20,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "How matters reach the High Court of Uttarakhand at Nainital, how to check case status and cause lists online, and which documents are usually relevant."
+  }
+ ]
+}

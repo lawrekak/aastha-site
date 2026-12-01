@@ -1,0 +1,368 @@
+{
+ "url": "https://advaasthavishwakarma.in/guides/",
+ "status_code": 200,
+ "redirect_chain": [],
+ "headers": {
+  "Date": "Tue, 01 Dec 2026 23:13:03 GMT",
+  "Content-Type": "text/html",
+  "Transfer-Encoding": "chunked",
+  "Connection": "keep-alive",
+  "CF-Cache-Status": "HIT",
+  "Cache-Control": "public, max-age=0, must-revalidate",
+  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "permissions-policy": "camera=(), microphone=(), geolocation=()",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "x-content-type-options": "nosniff",
+  "x-frame-options": "SAMEORIGIN",
+  "Server-Timing": "cfCacheStatus;desc=\"HIT\", cfEdge;dur=30,cfOrigin;dur=0,cfWorker;dur=11",
+  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=pZXwle%2BKZH17S6Ljsdv4vcO8VkE1YQ%2FMi2Rfan5CW7yB2cwKPR9tZSjjK7NBBEgiI0u6FS2fWXiFD4C3bLOqycEC%2BVpo3I1NOks4ClXBiTEmphP0YIm7Awnrp8weTm2J89QRNNJNfDjsmQ%3D%3D\"}]}",
+  "Content-Encoding": "gzip",
+  "Server": "cloudflare",
+  "CF-RAY": "a635c7bdb806322f-SEA",
+  "alt-svc": "h3=\":443\"; ma=86400"
+ },
+ "meta_tags": {
+  "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
+  "description": "Plain-language guides on court procedure in Uttarakhand, starting with how matters reach the High Court at Nainital and how to check case status online.",
+  "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+  "author": "Aastha Vishwakarma",
+  "theme-color": "#1E3A8A",
+  "geo.region": "IN-UT",
+  "geo.placename": "Haldwani",
+  "og:type": "website",
+  "og:site_name": "Aastha Vishwakarma, Advocate",
+  "og:title": "Legal Guides for Uttarakhand | Aastha Vishwakarma, Advocate",
+  "og:description": "Plain-language guides on court procedure in Uttarakhand, starting with how matters reach the High Court at Nainital and how to check case status online.",
+  "og:url": "https://advaasthavishwakarma.in/guides/",
+  "og:image": "https://advaasthavishwakarma.in/assets/og.png",
+  "og:image:width": "1200",
+  "og:image:height": "630",
+  "og:locale": "en_IN",
+  "twitter:card": "summary_large_image"
+ },
+ "title": "Legal Guides for Uttarakhand | Aastha Vishwakarma, Advocate",
+ "description": "Plain-language guides on court procedure in Uttarakhand, starting with how matters reach the High Court at Nainital and how to check case status online.",
+ "canonical": "https://advaasthavishwakarma.in/guides/",
+ "h1_tags": [
+  "Guides on court procedure"
+ ],
+ "heading_structure": [
+  {
+   "level": 1,
+   "text": "Guides on court procedure"
+  },
+  {
+   "level": 2,
+   "text": "Taking a matter to the High Court of Uttarakhand at Nainital"
+  },
+  {
+   "level": 2,
+   "text": "Pages"
+  },
+  {
+   "level": 2,
+   "text": "Blog"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  }
+ ],
+ "word_count": 75,
+ "internal_links": [
+  {
+   "url": "https://advaasthavishwakarma.in/guides/#main",
+   "text": "Skip to content"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/about/",
+   "text": "About"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/practice-areas/",
+   "text": "Practice"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/guides/",
+   "text": "Guides"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/blog/",
+   "text": "Blog"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/faq/",
+   "text": "FAQ"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/contact/",
+   "text": "Contact"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/hi/",
+   "text": "à¤¹à¤¿à¤¨à¥à¤¦à¥"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/guides/uttarakhand-high-court-nainital/",
+   "text": "GuideTaking a matter to the High Court of Uttarakhand at NainitalHow matters reach the High Court of Uttarakhand at Nainital, how to check case status and cause lists online, and which documents are usually relevant."
+  }
+ ],
+ "external_links": [],
+ "images": [],
+ "structured_data": [
+  {
+   "@type": "WebSite",
+   "@id": "https://advaasthavishwakarma.in/#website",
+   "url": "https://advaasthavishwakarma.in/",
+   "name": "Aastha Vishwakarma, Advocate",
+   "inLanguage": [
+    "en-IN",
+    "hi-IN"
+   ],
+   "publisher": {
+    "@id": "https://advaasthavishwakarma.in/#firm"
+   }
+  },
+  {
+   "@type": [
+    "LegalService",
+    "LocalBusiness"
+   ],
+   "@id": "https://advaasthavishwakarma.in/#firm",
+   "name": "Vishwakarma, Kumar & Jain Law Offices",
+   "url": "https://advaasthavishwakarma.in/",
+   "telephone": "+91-8802029468",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "B-8, Vaishali Colony, Bhotia Parao",
+    "addressLocality": "Haldwani",
+    "addressRegion": "Uttarakhand",
+    "postalCode": "263139",
+    "addressCountry": "IN"
+   },
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=Vishwakarma%2C%20Kumar%20%26%20Jain%20Law%20Offices%2C%20B-8%20Vaishali%20Colony%2C%20Bhotia%20Parao%2C%20Haldwani",
+   "image": "https://advaasthavishwakarma.in/assets/og.png",
+   "logo": "https://advaasthavishwakarma.in/assets/icon-512.png",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "09:00",
+     "closes": "17:00"
+    }
+   ],
+   "areaServed": [
+    {
+     "@type": "Place",
+     "name": "Haldwani"
+    },
+    {
+     "@type": "Place",
+     "name": "Nainital"
+    },
+    {
+     "@type": "Place",
+     "name": "Kathgodam"
+    },
+    {
+     "@type": "Place",
+     "name": "Lalkuan"
+    },
+    {
+     "@type": "Place",
+     "name": "Ramnagar"
+    },
+    {
+     "@type": "Place",
+     "name": "Rudrapur"
+    },
+    {
+     "@type": "Place",
+     "name": "Kashipur"
+    },
+    {
+     "@type": "Place",
+     "name": "Almora"
+    },
+    {
+     "@type": "Place",
+     "name": "Pithoragarh"
+    },
+    {
+     "@type": "Place",
+     "name": "Bageshwar"
+    },
+    {
+     "@type": "Place",
+     "name": "Champawat"
+    },
+    {
+     "@type": "Place",
+     "name": "Uttarakhand"
+    },
+    {
+     "@type": "Place",
+     "name": "New Delhi"
+    }
+   ],
+   "knowsLanguage": [
+    "hi",
+    "en"
+   ],
+   "employee": {
+    "@id": "https://advaasthavishwakarma.in/#aastha"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://advaasthavishwakarma.in/#aastha",
+   "name": "Aastha Vishwakarma",
+   "alternateName": "à¤à¤¸à¥à¤¥à¤¾ à¤µà¤¿à¤¶à¥à¤µà¤à¤°à¥à¤®à¤¾",
+   "jobTitle": "Advocate",
+   "url": "https://advaasthavishwakarma.in/about/",
+   "image": "https://advaasthavishwakarma.in/assets/og.png",
+   "worksFor": {
+    "@id": "https://advaasthavishwakarma.in/#firm"
+   },
+   "telephone": "+91-8802029468",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "B-8, Vaishali Colony, Bhotia Parao",
+    "addressLocality": "Haldwani",
+    "addressRegion": "Uttarakhand",
+    "postalCode": "263139",
+    "addressCountry": "IN"
+   },
+   "knowsLanguage": [
+    "hi",
+    "en"
+   ],
+   "knowsAbout": [
+    "Education and service law",
+    "District Court practice",
+    "Matrimonial and family disputes",
+    "Constitutional and writ litigation",
+    "Criminal appeals and white-collar defence",
+    "Property and land",
+    "Insolvency (IBC)",
+    "Tribunal practice",
+    "Divorce and matrimonial law",
+    "Maintenance",
+    "Child custody and guardianship",
+    "Domestic violence law",
+    "Article 226 writ petitions",
+    "Prevention of Corruption Act",
+    "Insolvency and Bankruptcy Code",
+    "High Court of Uttarakhand practice"
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/in/aastha-vishwakarma-5b145016b/",
+    "https://www.google.com/search?kgmid=/g/11zxxc4ysy"
+   ],
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Bachelor of Laws (LL.B.): Faculty of Law, Campus Law Centre, University of Delhi",
+     "credentialCategory": "degree"
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Enrolment as an advocate, Bar Council of Uttarakhand",
+     "credentialCategory": "licence",
+     "dateCreated": "2018",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Bar Council of Uttarakhand",
+      "url": "https://www.barcouncilofuttarakhand.org/"
+     }
+    }
+   ],
+   "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Campus Law Centre, Faculty of Law, University of Delhi",
+    "parentOrganization": {
+     "@type": "CollegeOrUniversity",
+     "name": "University of Delhi"
+    }
+   },
+   "memberOf": {
+    "@type": "Organization",
+    "name": "Bar Council of Uttarakhand",
+    "url": "https://www.barcouncilofuttarakhand.org/"
+   },
+   "hasOccupation": {
+    "@type": "Occupation",
+    "name": "Advocate",
+    "occupationalCategory": {
+     "@type": "CategoryCode",
+     "codeValue": "2611",
+     "name": "Lawyers",
+     "inCodeSet": "ISCO-08"
+    },
+    "occupationLocation": {
+     "@type": "State",
+     "name": "Uttarakhand"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://advaasthavishwakarma.in/guides/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://advaasthavishwakarma.in/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://advaasthavishwakarma.in/guides/"
+    }
+   ]
+  },
+  {
+   "@type": "CollectionPage",
+   "@id": "https://advaasthavishwakarma.in/guides/#webpage",
+   "url": "https://advaasthavishwakarma.in/guides/",
+   "name": "Legal Guides for Uttarakhand | Aastha Vishwakarma, Advocate",
+   "description": "Plain-language guides on court procedure in Uttarakhand, starting with how matters reach the High Court at Nainital and how to check case status online.",
+   "inLanguage": "en-IN",
+   "isPartOf": {
+    "@id": "https://advaasthavishwakarma.in/#website"
+   },
+   "about": {
+    "@id": "https://advaasthavishwakarma.in/#aastha"
+   },
+   "dateModified": "2026-09-26",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://advaasthavishwakarma.in/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://advaasthavishwakarma.in/guides/#breadcrumb"
+   }
+  }
+ ],
+ "has_ssr_content": true,
+ "security_headers": {
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "Content-Security-Policy": null,
+  "X-Frame-Options": "SAMEORIGIN",
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=()"
+ },
+ "errors": []
+}
