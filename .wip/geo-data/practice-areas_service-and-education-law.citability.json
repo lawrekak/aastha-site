@@ -1,0 +1,109 @@
+{
+ "url": "https://advaasthavishwakarma.in/practice-areas/service-and-education-law/",
+ "total_blocks_analyzed": 2,
+ "average_citability_score": 40.5,
+ "optimal_length_passages": 0,
+ "grade_distribution": {
+  "A": 0,
+  "B": 0,
+  "C": 1,
+  "D": 0,
+  "F": 1
+ },
+ "top_5_citable": [
+  {
+   "heading": "Education and service law",
+   "word_count": 90,
+   "total_score": 54,
+   "grade": "C",
+   "label": "Moderate Citability",
+   "breakdown": {
+    "answer_block_quality": 30,
+    "self_containment": 19,
+    "structural_readability": 5,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Matters for teachers and staff of recognised private schools and for public employees. à¤¸à¥à¤µà¤¾ à¤à¤µà¤ à¤¶à¤¿à¤à¥à¤·à¤¾ à¤à¤¾à¤¨à¥à¤¨:à¤¶à¤¿à¤à¥à¤·à¤à¥à¤, à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤²à¤¯ à¤à¤°à¥à¤®à¤à¤¾à¤°à¤¿à¤¯à¥à¤ à¤à¤° à¤¸à¤°à¤à¤¾à¤°à¥ à¤à¤°à¥à¤®à¤à¤¾à¤°à¤¿à¤¯à¥à¤ à¤à¥ à¤¸à¥à¤µà¤¾ à¤®à¤¾à¤®à¤²à¥: à¤µà¥à¤¤à¤¨ à¤à¤¯à¥à¤ à¤¬à¤à¤¾à¤¯à¤¾, à¤ à¤µà¤à¤¾à¤¶..."
+  },
+  {
+   "heading": "Typical matters",
+   "word_count": 21,
+   "total_score": 27,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 10,
+    "self_containment": 12,
+    "structural_readability": 5,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Pay-commission arrears (6th and 7th CPC)Child care leave and other service benefitsContempt petitions to enforce court ordersDisputes under school education statutes"
+  }
+ ],
+ "bottom_5_citable": [
+  {
+   "heading": "Typical matters",
+   "word_count": 21,
+   "total_score": 27,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 10,
+    "self_containment": 12,
+    "structural_readability": 5,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Pay-commission arrears (6th and 7th CPC)Child care leave and other service benefitsContempt petitions to enforce court ordersDisputes under school education statutes"
+  },
+  {
+   "heading": "Education and service law",
+   "word_count": 90,
+   "total_score": 54,
+   "grade": "C",
+   "label": "Moderate Citability",
+   "breakdown": {
+    "answer_block_quality": 30,
+    "self_containment": 19,
+    "structural_readability": 5,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Matters for teachers and staff of recognised private schools and for public employees. à¤¸à¥à¤µà¤¾ à¤à¤µà¤ à¤¶à¤¿à¤à¥à¤·à¤¾ à¤à¤¾à¤¨à¥à¤¨:à¤¶à¤¿à¤à¥à¤·à¤à¥à¤, à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤²à¤¯ à¤à¤°à¥à¤®à¤à¤¾à¤°à¤¿à¤¯à¥à¤ à¤à¤° à¤¸à¤°à¤à¤¾à¤°à¥ à¤à¤°à¥à¤®à¤à¤¾à¤°à¤¿à¤¯à¥à¤ à¤à¥ à¤¸à¥à¤µà¤¾ à¤®à¤¾à¤®à¤²à¥: à¤µà¥à¤¤à¤¨ à¤à¤¯à¥à¤ à¤¬à¤à¤¾à¤¯à¤¾, à¤ à¤µà¤à¤¾à¤¶..."
+  }
+ ],
+ "all_blocks": [
+  {
+   "heading": "Education and service law",
+   "word_count": 90,
+   "total_score": 54,
+   "grade": "C",
+   "label": "Moderate Citability",
+   "breakdown": {
+    "answer_block_quality": 30,
+    "self_containment": 19,
+    "structural_readability": 5,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Matters for teachers and staff of recognised private schools and for public employees. à¤¸à¥à¤µà¤¾ à¤à¤µà¤ à¤¶à¤¿à¤à¥à¤·à¤¾ à¤à¤¾à¤¨à¥à¤¨:à¤¶à¤¿à¤à¥à¤·à¤à¥à¤, à¤µà¤¿à¤¦à¥à¤¯à¤¾à¤²à¤¯ à¤à¤°à¥à¤®à¤à¤¾à¤°à¤¿à¤¯à¥à¤ à¤à¤° à¤¸à¤°à¤à¤¾à¤°à¥ à¤à¤°à¥à¤®à¤à¤¾à¤°à¤¿à¤¯à¥à¤ à¤à¥ à¤¸à¥à¤µà¤¾ à¤®à¤¾à¤®à¤²à¥: à¤µà¥à¤¤à¤¨ à¤à¤¯à¥à¤ à¤¬à¤à¤¾à¤¯à¤¾, à¤ à¤µà¤à¤¾à¤¶..."
+  },
+  {
+   "heading": "Typical matters",
+   "word_count": 21,
+   "total_score": 27,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 10,
+    "self_containment": 12,
+    "structural_readability": 5,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Pay-commission arrears (6th and 7th CPC)Child care leave and other service benefitsContempt petitions to enforce court ordersDisputes under school education statutes"
+  }
+ ]
+}

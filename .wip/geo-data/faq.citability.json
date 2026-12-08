@@ -1,0 +1,64 @@
+{
+ "url": "https://advaasthavishwakarma.in/faq/",
+ "total_blocks_analyzed": 1,
+ "average_citability_score": 39,
+ "optimal_length_passages": 0,
+ "grade_distribution": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 1,
+  "F": 0
+ },
+ "top_5_citable": [
+  {
+   "heading": "Frequently asked questions",
+   "word_count": 248,
+   "total_score": 39,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 6,
+    "self_containment": 19,
+    "structural_readability": 12,
+    "statistical_density": 2,
+    "uniqueness_signals": 0
+   },
+   "preview": "The High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, the NCLAT, the Central Administrative Tribunal and the Supreme Court. Under Section..."
+  }
+ ],
+ "bottom_5_citable": [
+  {
+   "heading": "Frequently asked questions",
+   "word_count": 248,
+   "total_score": 39,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 6,
+    "self_containment": 19,
+    "structural_readability": 12,
+    "statistical_density": 2,
+    "uniqueness_signals": 0
+   },
+   "preview": "The High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, the NCLAT, the Central Administrative Tribunal and the Supreme Court. Under Section..."
+  }
+ ],
+ "all_blocks": [
+  {
+   "heading": "Frequently asked questions",
+   "word_count": 248,
+   "total_score": 39,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 6,
+    "self_containment": 19,
+    "structural_readability": 12,
+    "statistical_density": 2,
+    "uniqueness_signals": 0
+   },
+   "preview": "The High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, the NCLAT, the Central Administrative Tribunal and the Supreme Court. Under Section..."
+  }
+ ]
+}

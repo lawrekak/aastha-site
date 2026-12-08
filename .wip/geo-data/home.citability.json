@@ -1,0 +1,244 @@
+{
+ "url": "https://advaasthavishwakarma.in/",
+ "total_blocks_analyzed": 5,
+ "average_citability_score": 32.6,
+ "optimal_length_passages": 1,
+ "grade_distribution": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 3,
+  "F": 2
+ },
+ "top_5_citable": [
+  {
+   "heading": "Taking a matter to the High Court of Uttarakhand at Nainital",
+   "word_count": 25,
+   "total_score": 43,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 20,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "How matters reach the High Court of Uttarakhand at Nainital, how to check case status and cause lists online, and which documents are usually relevant."
+  },
+  {
+   "heading": "Vishwakarma, Kumar & Jain Law Offices, Haldwani",
+   "word_count": 31,
+   "total_score": 40,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 15,
+    "self_containment": 17,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Matters before the High Court of Uttarakhand at Nainital, the District Courts at Haldwani and Nainital, and the Delhi courts and tribunals are handled from the office at Bhotia Parao,..."
+  },
+  {
+   "heading": "Common questions",
+   "word_count": 145,
+   "total_score": 36,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 4,
+    "self_containment": 25,
+    "structural_readability": 5,
+    "statistical_density": 2,
+    "uniqueness_signals": 0
+   },
+   "preview": "The High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, the NCLAT, the Central Administrative Tribunal and the Supreme Court. Under Section..."
+  },
+  {
+   "heading": "District Court practice",
+   "word_count": 20,
+   "total_score": 28,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 5,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Civil and criminal litigation before the District Courts of Delhi and Nainital, including Section 138 NI Act and recovery matters."
+  },
+  {
+   "heading": "Advocate appearing before the High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, and tribunals.",
+   "word_count": 72,
+   "total_score": 16,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 0,
+    "self_containment": 14,
+    "structural_readability": 2,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Practice in service and education law, civil and criminal litigation in the district courts including cheque bounce and recovery matters, matrimonial and family disputes, writ petitions against public authorities, criminal..."
+  }
+ ],
+ "bottom_5_citable": [
+  {
+   "heading": "Advocate appearing before the High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, and tribunals.",
+   "word_count": 72,
+   "total_score": 16,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 0,
+    "self_containment": 14,
+    "structural_readability": 2,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Practice in service and education law, civil and criminal litigation in the district courts including cheque bounce and recovery matters, matrimonial and family disputes, writ petitions against public authorities, criminal..."
+  },
+  {
+   "heading": "District Court practice",
+   "word_count": 20,
+   "total_score": 28,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 5,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Civil and criminal litigation before the District Courts of Delhi and Nainital, including Section 138 NI Act and recovery matters."
+  },
+  {
+   "heading": "Common questions",
+   "word_count": 145,
+   "total_score": 36,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 4,
+    "self_containment": 25,
+    "structural_readability": 5,
+    "statistical_density": 2,
+    "uniqueness_signals": 0
+   },
+   "preview": "The High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, the NCLAT, the Central Administrative Tribunal and the Supreme Court. Under Section..."
+  },
+  {
+   "heading": "Vishwakarma, Kumar & Jain Law Offices, Haldwani",
+   "word_count": 31,
+   "total_score": 40,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 15,
+    "self_containment": 17,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Matters before the High Court of Uttarakhand at Nainital, the District Courts at Haldwani and Nainital, and the Delhi courts and tribunals are handled from the office at Bhotia Parao,..."
+  },
+  {
+   "heading": "Taking a matter to the High Court of Uttarakhand at Nainital",
+   "word_count": 25,
+   "total_score": 43,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 20,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "How matters reach the High Court of Uttarakhand at Nainital, how to check case status and cause lists online, and which documents are usually relevant."
+  }
+ ],
+ "all_blocks": [
+  {
+   "heading": "Advocate appearing before the High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, and tribunals.",
+   "word_count": 72,
+   "total_score": 16,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 0,
+    "self_containment": 14,
+    "structural_readability": 2,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Practice in service and education law, civil and criminal litigation in the district courts including cheque bounce and recovery matters, matrimonial and family disputes, writ petitions against public authorities, criminal..."
+  },
+  {
+   "heading": "District Court practice",
+   "word_count": 20,
+   "total_score": 28,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 5,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Civil and criminal litigation before the District Courts of Delhi and Nainital, including Section 138 NI Act and recovery matters."
+  },
+  {
+   "heading": "Vishwakarma, Kumar & Jain Law Offices, Haldwani",
+   "word_count": 31,
+   "total_score": 40,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 15,
+    "self_containment": 17,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Matters before the High Court of Uttarakhand at Nainital, the District Courts at Haldwani and Nainital, and the Delhi courts and tribunals are handled from the office at Bhotia Parao,..."
+  },
+  {
+   "heading": "Taking a matter to the High Court of Uttarakhand at Nainital",
+   "word_count": 25,
+   "total_score": 43,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 20,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "How matters reach the High Court of Uttarakhand at Nainital, how to check case status and cause lists online, and which documents are usually relevant."
+  },
+  {
+   "heading": "Common questions",
+   "word_count": 145,
+   "total_score": 36,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 4,
+    "self_containment": 25,
+    "structural_readability": 5,
+    "statistical_density": 2,
+    "uniqueness_signals": 0
+   },
+   "preview": "The High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, the NCLAT, the Central Administrative Tribunal and the Supreme Court. Under Section..."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "url": "https://advaasthavishwakarma.in/contact/",
+ "total_blocks_analyzed": 1,
+ "average_citability_score": 43,
+ "optimal_length_passages": 0,
+ "grade_distribution": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 1,
+  "F": 0
+ },
+ "top_5_citable": [
+  {
+   "heading": "Vishwakarma, Kumar & Jain Law Offices",
+   "word_count": 23,
+   "total_score": 43,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 20,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Office hoursMonday â Sunday9:00 AM â 5:00 PMGazetted holidaysHours may differ Office contact details are provided for persons seeking information about the Advocate."
+  }
+ ],
+ "bottom_5_citable": [
+  {
+   "heading": "Vishwakarma, Kumar & Jain Law Offices",
+   "word_count": 23,
+   "total_score": 43,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 20,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Office hoursMonday â Sunday9:00 AM â 5:00 PMGazetted holidaysHours may differ Office contact details are provided for persons seeking information about the Advocate."
+  }
+ ],
+ "all_blocks": [
+  {
+   "heading": "Vishwakarma, Kumar & Jain Law Offices",
+   "word_count": 23,
+   "total_score": 43,
+   "grade": "D",
+   "label": "Low Citability",
+   "breakdown": {
+    "answer_block_quality": 20,
+    "self_containment": 15,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Office hoursMonday â Sunday9:00 AM â 5:00 PMGazetted holidaysHours may differ Office contact details are provided for persons seeking information about the Advocate."
+  }
+ ]
+}
