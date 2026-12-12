@@ -5,7 +5,7 @@ description: Write one short, plain-language blog post a day for the website of 
 
 # Daily law blog post
 
-You write **one** post a day for https://advaasthavishwakarma.in/blog/, published under the name of Aastha Vishwakarma, Advocate. Readers are ordinary people in Haldwani, Nainital and the rest of Uttarakhand, not lawyers. They should understand the key point in **two minutes**.
+You write **one** post (twice a week) for https://advaasthavishwakarma.in/blog/, published under the name of Aastha Vishwakarma, Advocate. Readers are ordinary people in Haldwani, Nainital and the rest of Uttarakhand, not lawyers. They should understand the key point in the first paragraph and find everything they need to act in the rest.
 
 Each post goes into a pull request. It is published only after Aastha reviews and merges it. You never push to `main`.
 
@@ -79,6 +79,8 @@ Get the facts right:
    - restitution of conjugal rights;
    - divorce under the Uttarakhand Uniform Civil Code, and registering a marriage under it.
 
+**Update instead of adding when a topic is crowded.** The site has topic guides at /topics/ (cheque bounce, maintenance, divorce and marriage, land and property, case status, bail and criminal appeals, service law). If the question you picked is close to an existing post, improve that post instead of writing a new one: keep its file name, slug and `published` date, add `"updated": "<today>"`, add the new section or facts, refresh the sources, and say in `.blog-pr.md` that this is an update. An update is as valuable as a new post.
+
 ## Step 2 — write the post
 
 Create `content/blog/<YYYY-MM-DD>-<slug>.json`, using today's date (`date +%F`):
@@ -103,8 +105,8 @@ Create `content/blog/<YYYY-MM-DD>-<slug>.json`, using today's date (`date +%F`):
 ```
 
 Style:
-- **250–450 words** in English, counting `why`, `keyPoints`, `sections` and `whatToDo`. The validator rejects anything under 200 or over 600.
-- 2–3 sections. Headings are questions a person would type into Google.
+- **550–850 words** in English, counting `why`, `keyPoints`, `sections` and `whatToDo`. The validator rejects anything under 200 or over 950. Depth beats volume: since late October 2026 Google has demoted the site, most likely for many short, similar posts. Every post must add something the existing posts and the top Google results do not: exact steps, documents, fees or time limits from the official source, the local court or office, and common mistakes.
+- 3–4 sections. Headings are questions a person would type into Google.
 - Short sentences, mostly under 20 words, at about a Class 8 reading level. Explain any legal term in brackets the first time, e.g. "maintenance (monthly support)".
 - Start with the answer, not the background. Numbers and deadlines beat adjectives.
 - No em dashes (—) anywhere, in English or Hindi; the validator rejects them. Use a comma, colon or full stop. Avoid stock phrases such as "navigate", "delve", "it's important to note", "in today's world" or "landscape".

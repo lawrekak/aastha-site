@@ -1,8 +1,11 @@
-name: Notify search engines (manual)
+name: Notify search engines (Bing and other IndexNow engines)
 
-# Cloudflare Crawler Hints pings IndexNow automatically when pages change.
-# Run this by hand after a large content update if you want to be sure.
+# Runs after every content change on main, so Bing (which also feeds ChatGPT search and Copilot)
+# hears about new and updated pages the same day. Free: no Claude involved.
 on:
+  push:
+    branches: [main]
+    paths: ["content/**", "build.mjs"]
   workflow_dispatch:
 
 jobs:

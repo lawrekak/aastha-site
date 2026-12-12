@@ -110,7 +110,7 @@ for (const f of (fs.existsSync(BLOG) ? fs.readdirSync(BLOG) : []).filter((x) => 
   if (!Array.isArray(a.sections) || !a.sections.length || a.sections.some((x) => !x.h || !Array.isArray(x.p) || !x.p.length)) err(w, "sections must be [{h, p: [...]}]");
   else {
     const total = wc([a.why, ...a.keyPoints, ...a.sections.flatMap((x) => [x.h, ...x.p]), ...(a.whatToDo || [])].join(" "));
-    if (total < 200 || total > 600) err(w, `${total} words: keep posts between 200 and 600 words`);
+    if (total < 200 || total > 950) err(w, `${total} words: keep posts between 200 and 950 words`);
     a.sections.flatMap((x) => x.p).forEach((para) => { if (wc(para) > 90) warn(w, "a paragraph is over 90 words; split it"); });
   }
   if (!Array.isArray(a.sources) || !a.sources.length || a.sources.some((x) => !x.title || !/^https:\/\//.test(x.url || ""))) err(w, "needs at least one source with title and https url");
