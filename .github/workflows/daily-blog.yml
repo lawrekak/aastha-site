@@ -1,6 +1,6 @@
-name: Daily blog post (opens a pull request for review)
+name: Blog post, twice a week (opens a pull request for review)
 
-# Every day at 06:20 IST, Claude picks a current legal topic people in Uttarakhand are
+# Mondays and Thursdays at 06:20 IST, Claude picks a current legal topic people in Uttarakhand are
 # searching for, writes one short post (English and Hindi) following the skill in
 # .claude/skills/daily-law-blog/SKILL.md, checks it with the site validator, and opens a
 # pull request. Nothing is published until Aastha merges it; merging deploys via Cloudflare.
@@ -11,7 +11,7 @@ name: Daily blog post (opens a pull request for review)
 
 on:
   schedule:
-    - cron: "50 0 * * *"
+    - cron: "50 0 * * 1,4"   # twice a week: about 9 posts a month, roughly $5 of the $10 monthly Claude budget
   workflow_dispatch:
 
 permissions:
@@ -63,7 +63,7 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           claude_args: |
             --model claude-sonnet-5
-            --max-turns 60
+            --max-turns 40
             --allowedTools "Skill,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(node:*),Bash(date:*),Bash(ls:*),Bash(cat:*),Bash(gh pr list:*)"
           prompt: |
             Use the daily-law-blog skill (.claude/skills/daily-law-blog/SKILL.md) and follow it exactly.

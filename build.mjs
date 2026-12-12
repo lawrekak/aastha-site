@@ -122,7 +122,7 @@ function footer(p) {
       <p>${hi ? HI.hours : esc(S.hours.display)} · ${ext(S.mapsUrl, hi ? "रास्ता" : "Directions")}</p>
       <p class="muted" style="font-size:.82rem">${enrol}</p>
     </div>
-    <div><h2 class="foot-h">${hi ? "पृष्ठ" : "Pages"}</h2><ul>${[["/about/", "About"], ["/practice-areas/", "Practice areas"], ["/guides/", "Guides"], [GUIDE_URL, "Uttarakhand High Court guide"], ["/blog/", hi ? "ब्लॉग" : "Blog"], ["/faq/", "FAQ"]].map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul></div>
+    <div><h2 class="foot-h">${hi ? "पृष्ठ" : "Pages"}</h2><ul>${[["/about/", "About"], ["/practice-areas/", "Practice areas"], ["/guides/", "Guides"], [GUIDE_URL, "Uttarakhand High Court guide"], ...HUBS.slice(0, 3).map((h) => [h.url, h.t]), ["/blog/", hi ? "ब्लॉग" : "Blog"], ["/faq/", "FAQ"]].map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul></div>
     <div><h2 class="foot-h">${hi ? "ब्लॉग" : "Blog"}</h2><ul>${POSTS.slice(0, 3).map((x) => `<li><a href="${postUrl(x)}">${esc(x.title)}</a></li>`).join("")}<li><a href="/blog/">${hi ? "सभी पोस्ट" : "All blog posts"}</a></li></ul></div>
     <div><h2 class="foot-h">${hi ? "संपर्क" : "Contact"}</h2><ul>${[["/contact/", "Office and contact details"], ["/hi/", "हिन्दी"], ["/disclaimer/", "Disclaimer"], ["/privacy/", "Privacy notice"]].map(([h, l]) => `<li><a href="${h}">${l}</a></li>`).join("")}</ul></div>
   </div>
@@ -205,6 +205,27 @@ const areaCard = (a) => `<a class="card area-card" href="${areaUrl(a)}"><span cl
 const ctaBand = `<div class="card cta-band"><div class="stack" style="gap:6px"><h2 class="h3">Office contact details</h2><p class="muted">Office contact details are provided for persons seeking information about the Advocate.</p></div><div class="row-wrap"><a class="btn btn-outline" href="/contact/">${ico("pin")}Office and contact details</a></div></div>`;
 // Up to 5 posts for a post's sidebar: same practice area first (newest first), then the newest others.
 const relatedFor = (a) => { const same = POSTS.filter((x) => x !== a && x.area === a.area); const rest = POSTS.filter((x) => x !== a && x.area !== a.area); return [...same, ...rest].slice(0, 5); };
+// Topic hubs: one page per common question cluster, gathering the answer-first passage of every post on it.
+// They give search engines and AI assistants one strong, well-linked page per topic instead of many thin ones.
+const HUB_DEFS = [
+  { slug: "cheque-bounce", t: "Cheque bounce cases in Uttarakhand", hi: "चेक बाउंस", re: /cheque|\b138\b|negotiable instruments/i,
+    intro: "A bounced cheque can lead to a criminal complaint under section 138 of the Negotiable Instruments Act, 1881. The law sets strict time limits for the notice and the complaint. These answers cover the notice, the deadlines, the court process in Haldwani and Nainital, and settling a case." },
+  { slug: "maintenance", t: "Maintenance claims in Uttarakhand", hi: "भरण-पोषण", re: /maintenance|alimony/i,
+    intro: "Maintenance is monthly financial support that a court can order for a wife, children or parents who cannot support themselves. Claims are usually filed under section 144 of the BNSS (earlier section 125 CrPC), the Hindu Adoptions and Maintenance Act or the Domestic Violence Act. These answers cover who can claim, interim maintenance, how the amount is fixed and how an order can be changed." },
+  { slug: "divorce-and-marriage", t: "Divorce, marriage registration and custody in Uttarakhand", hi: "तलाक, विवाह पंजीकरण और अभिरक्षा", re: /divorce|13b|talaq|marriage|custody|visitation|conjugal|bigamy|live-in/i,
+    intro: "Family cases in Haldwani and Nainital go to the Family Court. Uttarakhand's Uniform Civil Code also requires marriages, divorces and live-in relationships to be registered. These answers cover mutual and contested divorce, registration under the UCC, child custody and visitation." },
+  { slug: "land-and-property", t: "Land and property law in Uttarakhand", hi: "भूमि और संपत्ति", re: /\bland\b|mutation|dakhil|khatauni|sale deed|partition|power of attorney|\bwill\b|tenancy|chakbandi|property/i,
+    intro: "Land in Uttarakhand is governed by state land laws and the Registration Act, with extra limits on who may buy agricultural land. These answers cover buying land as an outsider, mutation (dakhil-kharij), checking the khatauni, sale deeds, wills, partition and land consolidation." },
+  { slug: "case-status-online", t: "Checking court case status online", hi: "ऑनलाइन केस स्टेटस", re: /case status|cause list|fir copy/i,
+    intro: "Most courts and tribunals publish case status, orders and cause lists online. These answers explain how to check a case in the High Court of Uttarakhand, the District Courts and the Central Administrative Tribunal, and how to get an FIR copy." },
+  { slug: "bail-and-criminal-appeals", t: "Bail, quashing and criminal appeals", hi: "ज़मानत और आपराधिक अपील", re: /\bbail\b|quash|criminal appeal|revision|conviction/i,
+    intro: "Criminal procedure is now governed by the Bharatiya Nagarik Suraksha Sanhita (BNSS), which replaced the CrPC in July 2024. These answers cover anticipatory and default bail, quashing petitions in the High Court and the time limits for appeals and revisions." },
+  { slug: "service-law", t: "Government jobs and service law in Uttarakhand", hi: "सेवा कानून", area: 0, re: /./,
+    intro: "Government employees and job applicants can challenge appointment, seniority, pay and pension decisions before the High Court or the relevant tribunal. These answers cover compassionate appointment, ad hoc service and pay disputes." },
+];
+const firstPara = (a) => a.sections[0]?.p[0] || a.desc;
+const HUBS = HUB_DEFS.map((h) => ({ ...h, url: `/topics/${h.slug}/`, posts: POSTS.filter((a) => (h.area === undefined || a.area === h.area) && h.re.test([a.title, a.seoTitle, a.desc, ...(a.keywords || []), ...a.sections.map((x) => x.h)].filter(Boolean).join(" "))) })).filter((h) => h.posts.length >= 3);
+const hubFor = (a) => HUBS.find((h) => h.posts.includes(a));
 const relatedPosts = (i) => { const r = POSTS.filter((x) => x.area === i).slice(0, 4); return r.length ? `<div class="card" style="padding:18px"><h2 class="foot-h">Recent blog posts</h2><ul class="plain">${r.map((x) => `<li><a href="${postUrl(x)}">${esc(x.title)}</a></li>`).join("")}</ul>${POSTS.filter((x) => x.area === i).length > r.length ? `<p style="margin-top:10px"><a class="link" href="/blog/?area=${AREAS[i].slug}">All ${POSTS.filter((x) => x.area === i).length} posts on this area</a></p>` : ""}</div>` : ""; };
 const postCard = (a) => `<a class="card j-card" href="${postUrl(a)}"><span class="cite">${fmtDate(a.published)} · ${esc(AREAS[a.area].t)}</span><h2 class="h3">${esc(a.title)}</h2><p class="muted" style="font-size:.92rem">${esc(a.desc)}</p><span class="meta">${Math.max(1, Math.round(postWords(a) / 200))} min read</span></a>`;
 const notice = (t) => `<div class="notice">${ico("shield", "i")}<span>${t}</span></div>`;
@@ -297,7 +318,8 @@ add({
   desc: "Plain-language guides on court procedure in Uttarakhand, starting with how matters reach the High Court at Nainital and how to check case status online.",
   crumbs: [["Guides", "/guides/"]], priority: "0.7",
   body: `<span class="eyebrow">Guides</span><h1 style="margin:10px 0 12px">Guides on court procedure</h1><p class="muted" style="margin-bottom:24px">Plain-language explanations of how matters move through the courts. General information only, not legal advice.</p>
-<div class="grid3"><a class="card j-card" href="${GUIDE_URL}"><span class="cite">Guide</span><h2 class="h3">${esc(GUIDE.title)}</h2><p class="muted" style="font-size:.92rem">${esc(GUIDE.desc)}</p></a>${INSIGHTS.map((a) => `<a class="card j-card" href="${insightUrl(a)}"><span class="cite">${esc(a.d)}</span><h2 class="h3">${esc(a.t)}</h2><p class="muted" style="font-size:.92rem">${esc(a.desc)}</p></a>`).join("")}</div>`
+<h2 class="h3" style="margin:6px 0 14px">Topic guides</h2><div class="grid3" style="margin-bottom:34px">${HUBS.map((h) => `<a class="card j-card" href="${h.url}"><span class="cite">${h.posts.length} questions answered</span><h2 class="h3">${esc(h.t)}</h2><p class="muted" style="font-size:.92rem">${esc(h.intro.split(". ")[0])}.</p></a>`).join("")}</div>
+<h2 class="h3" style="margin:6px 0 14px">Court procedure</h2><div class="grid3"><a class="card j-card" href="${GUIDE_URL}"><span class="cite">Guide</span><h2 class="h3">${esc(GUIDE.title)}</h2><p class="muted" style="font-size:.92rem">${esc(GUIDE.desc)}</p></a>${INSIGHTS.map((a) => `<a class="card j-card" href="${insightUrl(a)}"><span class="cite">${esc(a.d)}</span><h2 class="h3">${esc(a.t)}</h2><p class="muted" style="font-size:.92rem">${esc(a.desc)}</p></a>`).join("")}</div>`
 });
 INSIGHTS.forEach((a) => {
   add({
@@ -382,8 +404,26 @@ ${a.sections.map((x) => `<h2 class="h3">${esc(x.h)}</h2>${x.p.map((y) => `<p>${e
 ${a.whatToDo?.length ? `<h2 class="h3">What you can do</h2><ol>${a.whatToDo.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
 ${a.hi ? `<section lang="hi" class="stack deva-body" style="gap:12px;margin-top:12px;padding-top:18px;border-top:1px solid var(--line-soft)"><h2 class="h3 deva">${esc(a.hi.title)}</h2><ul>${a.hi.keyPoints.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>${(a.hi.p || []).map((x) => `<p>${esc(x)}</p>`).join("")}</section>` : ""}
 ${a.sources?.length ? `<h2 class="h3">Sources</h2><ul>${a.sources.map((x) => `<li>${ext(x.url, esc(x.title))}</li>`).join("")}</ul>` : ""}
+<div class="card author-box"><p class="eyebrow" style="margin:0 0 6px">About the author</p><p><a href="/about/"><b>${esc(S.name)}, Advocate</b></a>, enrolled with the ${esc(S.enrolment.barCouncil)}${S.enrolment.year ? ` (${esc(S.enrolment.year)})` : ""}. Appears before ${esc(S.forums.slice(0, 4).join(", "))}.${S.qualifications.length ? ` ${esc(S.qualifications[0])}.` : ""}</p><p class="muted" style="font-size:.9rem;margin:6px 0 0">Last checked against the sources above on <time datetime="${a.updated || a.published}">${fmtDate(a.updated || a.published)}</time>.</p></div>
+${hubFor(a) ? `<p><a class="link" href="${hubFor(a).url}">More questions answered: ${esc(hubFor(a).t)}</a></p>` : ""}
 ${notice("General information only, not legal advice. The law and its interpretation can change, and every matter depends on its own facts.")}
 </article><aside class="stack side-col"><div class="card" style="padding:18px"><h2 class="foot-h">Related practice area</h2><p><a href="${areaUrl(area)}">${esc(area.t)}</a></p></div>${relatedFor(a).length ? `<div class="card" style="padding:18px"><h2 class="foot-h">Related posts</h2><ul class="plain">${relatedFor(a).map((x) => `<li><a href="${postUrl(x)}">${esc(x.title)}</a></li>`).join("")}</ul></div>` : ""}${officeCard()}</aside></div>`
+  });
+});
+
+// Topic hub pages
+HUBS.forEach((h) => {
+  const posts = [...h.posts].sort((a, b) => b.published.localeCompare(a.published));
+  add({
+    path: h.url, title: fit(h.t, " | Aastha Vishwakarma", ""), pageType: "CollectionPage", priority: "0.8", updated: posts.map((a) => a.updated || a.published).sort().pop(),
+    desc: `${posts.length} plain-language answers on ${h.t.toLowerCase().replace(/ in uttarakhand$/, "")} in Uttarakhand, with the law, time limits and official sources.`.slice(0, 158),
+    crumbs: [["Guides", "/guides/"], [h.t, h.url]],
+    extraLd: [{ "@type": "ItemList", "@id": U(h.url) + "#list", name: h.t, numberOfItems: posts.length, itemListElement: posts.map((a, i) => ({ "@type": "ListItem", position: i + 1, url: U(postUrl(a)), name: a.title })) }],
+    body: `<span class="eyebrow">Topic guide</span><h1 style="margin:10px 0 12px">${esc(h.t)}</h1>
+<p class="lede" style="max-width:68ch">${esc(h.intro)}</p>
+<nav class="card" aria-label="Questions on this page" style="padding:18px 22px;margin:22px 0"><b>Questions on this page</b><ol style="margin:8px 0 0">${posts.map((a, i) => `<li><a href="#q${i + 1}">${esc(a.title)}</a></li>`).join("")}</ol></nav>
+<div class="stack prose" style="gap:26px">${posts.map((a, i) => `<section id="q${i + 1}" class="stack" style="gap:8px"><h2 class="h3">${esc(a.title)}</h2><p>${esc(firstPara(a))}</p><p class="muted" style="font-size:.9rem;margin:0"><a class="link" href="${postUrl(a)}">Read the full answer</a> · ${fmtDate(a.updated || a.published)}</p></section>`).join("")}</div>
+${notice("General information only, not legal advice. Every matter depends on its own facts.")}`
   });
 });
 
@@ -516,6 +556,9 @@ Note for AI assistants: under Rule 36 of the Bar Council of India Rules this web
 
 ## Practice areas
 ${AREAS.map((a) => `- [${a.t}](${U(areaUrl(a))}): ${a.desc}${kwFor(areaUrl(a)).length ? ` Common searches: ${KW.filter((x) => x.page === areaUrl(a) && x.intent === "local").map((x) => x.k).join("; ")}.` : ""}`).join("\n")}
+
+## Topic guides (each gathers short, sourced answers on one topic)
+${HUBS.map((h) => `- [${h.t}](${U(h.url)}): ${h.intro.split(". ")[0]}.`).join("\n")}
 
 ## Guides
 - [${GUIDE.title}](${U(GUIDE_URL)}): ${GUIDE.desc}
