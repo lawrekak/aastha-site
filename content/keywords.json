@@ -1,7 +1,7 @@
 {
   "_about": "Top 50 search keywords for Aastha Vishwakarma's practice areas, from Google India autocomplete (27 Sep 2026), filtered for Rule 36: no 'best', 'fees', 'free consultation' or named lawyers. 'local' = someone looking for a lawyer (used in titles, descriptions and structured data); 'info' = someone asking how the law works (structured data, and topics for the daily blog).",
   "source": "Google autocomplete, hl=en, gl=in, seeds per practice area",
-  "updated": "2026-11-05",
+  "updated": "2026-12-12",
   "keywords": [
     {
       "k": "lawyer in haldwani",
@@ -29,7 +29,7 @@
       "intent": "local"
     },
     {
-      "k": "uttarakhand high court lawyer",
+      "k": "advocate haldwani",
       "page": "/",
       "intent": "local"
     },
@@ -79,9 +79,9 @@
       "intent": "info"
     },
     {
-      "k": "domestic violence case lawyer",
+      "k": "haldwani family court case status",
       "page": "/practice-areas/matrimonial-and-family-disputes/",
-      "intent": "local"
+      "intent": "info"
     },
     {
       "k": "child custody lawyer",
@@ -99,7 +99,7 @@
       "intent": "info"
     },
     {
-      "k": "talaq ke liye kya karna padega",
+      "k": "talaq ke liye kya karna padta hai",
       "page": "/practice-areas/matrimonial-and-family-disputes/",
       "intent": "info"
     },
@@ -159,7 +159,7 @@
       "intent": "local"
     },
     {
-      "k": "service law advocate uttarakhand",
+      "k": "uttarakhand service conduct rules 2002",
       "page": "/practice-areas/service-and-education-law/",
       "intent": "local"
     },
@@ -174,7 +174,7 @@
       "intent": "local"
     },
     {
-      "k": "writ petition high court case status",
+      "k": "nainital high court case status by name",
       "page": "/practice-areas/writ-petitions-public-authorities/",
       "intent": "info"
     },
@@ -339,7 +339,9 @@
       "uttarakhand high court case status",
       "nainital high court cause list",
       "uttarakhand high court case status by case number",
-      "uttarakhand high court case status by party name"
+      "uttarakhand high court case status by party name",
+      "uttarakhand high court case status by cnr number",
+      "nainital high court cause list today"
     ]
   },
   "history": [
@@ -502,6 +504,33 @@
         "service law advocate uttarakhand",
         "writ petition high court case status",
         "prevention of corruption act lawyer"
+      ]
+    },
+    {
+      "week": "2026-12-12",
+      "calls": 126,
+      "gscRows": 51,
+      "added": [
+        "advocate haldwani",
+        "haldwani family court case status",
+        "talaq ke liye kya karna padta hai",
+        "uttarakhand service conduct rules 2002",
+        "nainital high court case status by name"
+      ],
+      "removed": [
+        "uttarakhand high court lawyer",
+        "domestic violence case lawyer",
+        "talaq ke liye kya karna padega",
+        "service law advocate uttarakhand",
+        "writ petition high court case status"
+      ],
+      "notSeen": [
+        "हल्द्वानी वकील",
+        "child custody lawyer",
+        "bail lawyer haldwani",
+        "prevention of corruption act lawyer",
+        "can outsiders buy land in uttarakhand",
+        "nclat appeal time limit"
       ]
     }
   ]
