@@ -150,6 +150,7 @@ function layout(p) {
 ${alts.map(([l, h]) => `<link rel="alternate" hreflang="${l}" href="${U(h)}">`).join("\n")}
 <meta name="robots" content="${p.noindex ? "noindex, follow" : "index, follow, max-snippet:-1, max-image-preview:large"}">
 <meta name="author" content="${esc(S.name)}">
+<meta name="msvalidate.01" content="77CB5B158F71FDA181A139F3DCEFDACC">
 <meta name="theme-color" content="#1E3A8A">
 <meta name="geo.region" content="IN-UT">
 <meta name="geo.placename" content="Haldwani">
