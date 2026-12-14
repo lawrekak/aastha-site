@@ -1,0 +1,58 @@
+{
+  "title": "Domestic Violence Protection Order: What If It's Broken?",
+  "slug": "domestic-violence-protection-order-broken",
+  "published": "2026-12-14",
+  "area": 2,
+  "desc": "Breaking a domestic violence protection order is a separate crime under section 31 of the 2005 Act, with up to a year in jail or a fine up to Rs 20,000.",
+  "keywords": ["domestic violence protection order violation", "section 31 domestic violence act", "ghrelu hinsa adesh ka ullanghan", "protection order breach punishment", "domestic violence case Haldwani"],
+  "why": "People who get a protection order under the Domestic Violence Act often don't know what to do next if the other side simply ignores it, since breaking the order is itself a separate offence.",
+  "keyPoints": [
+    "Breaking a protection order under the Domestic Violence Act, 2005 is a separate crime, not just a paper violation.",
+    "Section 31 punishes breach with up to one year in jail, a fine up to Rs 20,000, or both.",
+    "The offence is cognizable and non-bailable, so police can register a case without waiting for a fresh court order.",
+    "The same Magistrate who passed the order also tries the breach, and can add a cruelty charge if the facts fit."
+  ],
+  "sections": [
+    {
+      "h": "Is Breaking a Domestic Violence Protection Order a Crime?",
+      "p": [
+        "Breaking a protection order passed under the Protection of Women from Domestic Violence Act, 2005 is a separate criminal offence under section 31 of that Act. In Haldwani and Nainital, the complaint about the breach goes to the same Judicial Magistrate who passed the original order. Breach carries up to one year in jail, a fine up to Rs 20,000, or both, on top of the order itself staying in force.",
+        "A breach can mean many things: contacting the woman after being told not to, entering the shared household she was allowed to stay in, turning up at her workplace, or getting someone else to do these things on the respondent's behalf. Each fresh act of contact or interference can count as a new breach, not just the first one."
+      ]
+    },
+    {
+      "h": "What Happens After You Report a Breach?",
+      "p": [
+        "Because section 31 makes breach a cognizable offence, the police can register an FIR and investigate it directly, without needing the Magistrate's permission first. The aggrieved woman, or the Protection Officer assigned to her case, can also file a written complaint directly before the Magistrate's court that passed the order.",
+        "If the facts of the breach also amount to cruelty, the Magistrate can frame a charge under section 85 of the Bharatiya Nyaya Sanhita, 2023 (the old section 498A of the Indian Penal Code) alongside the section 31 charge. The breach case does not replace the original Domestic Violence Act proceedings; both continue side by side."
+      ]
+    },
+    {
+      "h": "Do You Need Extra Evidence to Prove a Breach?",
+      "p": [
+        "The law gives the aggrieved woman some practical help here. Her own testimony about what happened can be enough for the Magistrate to conclude that a breach took place, without needing an independent witness in every case. This matters because breaches often happen with no one else present.",
+        "Even so, keeping a record strengthens the case: note the date, time and place of each breach, save any messages or calls, and tell the Protection Officer or police as soon as it happens rather than weeks later. A certified copy of the original order should be kept at hand to show it was in force at the time."
+      ]
+    }
+  ],
+  "whatToDo": [
+    "Keep a certified copy of the protection order with you at all times, at home and at work.",
+    "Report any breach to the police or the district Protection Officer immediately, since the offence is cognizable.",
+    "Write down the date, time, place and any witnesses of the breach as soon as it happens.",
+    "File the complaint before the same Magistrate's court that passed the original order, not a fresh case elsewhere."
+  ],
+  "hi": {
+    "title": "घरेलू हिंसा के सुरक्षा आदेश का उल्लंघन हो तो क्या करें?",
+    "keyPoints": [
+      "घरेलू हिंसा अधिनियम, 2005 के तहत दिए गए सुरक्षा आदेश का उल्लंघन करना खुद में एक अलग अपराध है।",
+      "धारा 31 के तहत उल्लंघन पर एक साल तक की कैद, 20,000 रुपये तक जुर्माना, या दोनों हो सकते हैं।",
+      "यह अपराध संज्ञेय और गैर-जमानती है, इसलिए पुलिस बिना अलग अदालती आदेश के मामला दर्ज कर सकती है।",
+      "जिस मजिस्ट्रेट ने आदेश दिया था, वही उल्लंघन के मामले की सुनवाई भी करता है।"
+    ],
+    "p": ["हल्द्वानी और नैनीताल में सुरक्षा आदेश के उल्लंघन की शिकायत उसी मजिस्ट्रेट की अदालत में दर्ज करानी चाहिए जिसने मूल आदेश पारित किया था। पीड़ित महिला पुलिस या प्रोटेक्शन ऑफिसर से तुरंत संपर्क कर सकती है।"]
+  },
+  "sources": [
+    {"title": "Protection of Women from Domestic Violence Act, 2005 – India Code", "url": "https://www.indiacode.nic.in/handle/123456789/1521"},
+    {"title": "Protection of Women from Domestic Violence Act, 2005 – National Commission for Women", "url": "https://cdn.ncw.gov.in/wp-content/uploads/2022/12/TheProtectionofWomenfromDomesticViolenceAct2005_0.pdf"}
+  ]
+}
