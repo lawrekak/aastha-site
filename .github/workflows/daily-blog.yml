@@ -10,8 +10,10 @@ name: Blog post, twice a week (opens a pull request for review)
 # Repository variable BLOG_PAUSED = "true" skips the daily run.
 
 on:
-  schedule:
-    - cron: "50 0 * * 1,4"   # twice a week: about 9 posts a month, roughly $5 of the $10 monthly Claude budget
+  # Schedule paused 2026-12-17: posts are now written by a Claude scheduled task on Harsh's plan
+  # (Mon/Thu 06:20 IST), which opens the same blog/<date> PR without using the API key.
+  # schedule:
+  #   - cron: "50 0 * * 1,4"
   workflow_dispatch:
 
 permissions:
