@@ -14,6 +14,10 @@ name: Weekly SEO agent (opens a pull request for review)
 # Needs repository secret ANTHROPIC_API_KEY. Optional: GSC_SERVICE_ACCOUNT_JSON.
 # Repository variable DRAFT_ARTICLES = "true" also drafts one long guide; by default (false) the agent makes technical fixes and a report only, since short posts now come from the daily blog agent.
 
+# Claude now runs as a scheduled task on Harsh's Claude plan (not the API key), from 2026-12-17.
+# This workflow still collects the free inputs on schedule and saves them to an inputs/* branch.
+# Set CLAUDE_IN_ACTIONS to "true" below to go back to running Claude here on ANTHROPIC_API_KEY.
+
 on:
   schedule:
     - cron: "45 4 2 * *"   # monthly: roughly $2 of the $10 monthly Claude budget
@@ -31,6 +35,8 @@ concurrency:
 jobs:
   seo-agent:
     runs-on: ubuntu-latest
+    env:
+      CLAUDE_IN_ACTIONS: "false"
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -86,7 +92,7 @@ jobs:
 
       - name: Claude SEO agent
         id: claude
-        if: steps.done.outputs.skip != 'yes'
+        if: steps.done.outputs.skip != 'yes' && env.CLAUDE_IN_ACTIONS == 'true'
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
         env:
@@ -104,6 +110,21 @@ jobs:
             This is an unattended, paid run that may be cut off. Work in the saved stages described there (start with `ls .wip/` and skip finished stages), use the pre-collected data in .wip/geo-data, gsc-report.md and audit-report.md, never start subagents or background work, never end a turn to "wait", and finish by writing .seo-pr.md.
             DRAFT_ARTICLES is "${{ vars.DRAFT_ARTICLES || 'false' }}".
             Today is the run date shown by `date +%F`.
+
+      - name: Publish the inputs for the Claude scheduled task (no API key used)
+        if: env.CLAUDE_IN_ACTIONS != 'true'
+        run: |
+          git config user.name "seo-agent"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan inputs-save
+          git rm -rqf --cached . >/dev/null
+          [ -e gsc-report.md ] && git add -f gsc-report.md
+          [ -e gsc-queries.json ] && git add -f gsc-queries.json
+          [ -e audit-report.md ] && git add -f audit-report.md
+          [ -e .wip/geo-data ] && git add -f .wip/geo-data
+          git commit -qm "Inputs $(TZ=Asia/Kolkata date +%F) (collected without Claude)"
+          git push -f origin HEAD:inputs/seo-agent
+          echo "Inputs saved to branch inputs/seo-agent; the Claude scheduled task on Harsh's plan picks them up."
 
       - name: Open the pull request (or file the report as an issue)
         if: steps.claude.outcome == 'success'

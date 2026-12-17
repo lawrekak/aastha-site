@@ -8,6 +8,10 @@ name: Weekly keyword refresh (opens a pull request for review)
 # Without the ANTHROPIC_API_KEY secret, the job still runs the research and files the report as
 # a GitHub issue, so no week is lost.
 
+# Claude now runs as a scheduled task on Harsh's Claude plan (not the API key), from 2026-12-17.
+# This workflow still collects the free inputs on schedule and saves them to an inputs/* branch.
+# Set CLAUDE_IN_ACTIONS to "true" below to go back to running Claude here on ANTHROPIC_API_KEY.
+
 on:
   schedule:
     - cron: "40 0 9 * *"   # monthly: under $1 of the $10 monthly Claude budget
@@ -25,6 +29,8 @@ concurrency:
 jobs:
   keywords:
     runs-on: ubuntu-latest
+    env:
+      CLAUDE_IN_ACTIONS: "false"
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
@@ -51,7 +57,7 @@ jobs:
         run: echo "present=$([ -n "$K" ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
 
       - name: Claude reviews the keywords
-        if: steps.key.outputs.present == 'yes'
+        if: steps.key.outputs.present == 'yes' && env.CLAUDE_IN_ACTIONS == 'true'
         uses: anthropics/claude-code-action@v1
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -67,7 +73,7 @@ jobs:
             Today is the date shown by `TZ=Asia/Kolkata date +%F`.
 
       - name: Open the pull request
-        if: steps.key.outputs.present == 'yes'
+        if: steps.key.outputs.present == 'yes' && env.CLAUDE_IN_ACTIONS == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -85,11 +91,17 @@ jobs:
           gh label create keywords --color 7C3AED --force || true
           gh pr create --base main --head "$BRANCH" --label keywords --title "Weekly keyword refresh $DAY" --body-file pr.md
 
-      - name: File the report as an issue (no Claude key yet)
-        if: steps.key.outputs.present != 'yes'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish the inputs for the Claude scheduled task (no API key used)
+        if: env.CLAUDE_IN_ACTIONS != 'true'
         run: |
-          { echo "Weekly keyword research. Add the ANTHROPIC_API_KEY secret to have Claude apply updates as a pull request."; echo; cat keyword-report.md; } > issue.md
-          gh label create keywords --color 7C3AED --force || true
-          gh issue create --title "Keyword research $(TZ=Asia/Kolkata date +%F)" --body-file issue.md --label keywords
+          git config user.name "keyword-agent"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan inputs-save
+          git rm -rqf --cached . >/dev/null
+          [ -e keyword-report.md ] && git add -f keyword-report.md
+          [ -e keyword-candidates.json ] && git add -f keyword-candidates.json
+          [ -e gsc-report.md ] && git add -f gsc-report.md
+          [ -e gsc-queries.json ] && git add -f gsc-queries.json
+          git commit -qm "Inputs $(TZ=Asia/Kolkata date +%F) (collected without Claude)"
+          git push -f origin HEAD:inputs/keywords
+          echo "Inputs saved to branch inputs/keywords; the Claude scheduled task on Harsh's plan picks them up."
