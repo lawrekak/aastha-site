@@ -1,0 +1,82 @@
+{
+  "title": "How to Check Haldwani Family Court Case Status Online",
+  "slug": "haldwani-family-court-case-status-online",
+  "published": "2026-12-24",
+  "area": 2,
+  "desc": "Check a Haldwani Family Court case status online on the Nainital district court website or the eCourts Services app, using six search options.",
+  "keywords": [
+    "haldwani family court case status",
+    "family court case status",
+    "case status Nainital district court",
+    "eCourts case status",
+    "हल्द्वानी फैमिली कोर्ट केस स्टेटस",
+    "family court haldwani"
+  ],
+  "why": "Many people with a divorce, maintenance or custody case in Haldwani travel to court only to learn the date has changed, when the status can be checked from home.",
+  "keyPoints": [
+    "The Nainital district court website, nainital.dcourts.gov.in, lets you search case status by six options, including case number and party name.",
+    "The eCourts Services app for Android and iOS gives the same search on a phone.",
+    "The same site has court orders, the daily cause list (the day's hearing list) and an SMS case-status option.",
+    "Online status is for information. Use an eTrue copy or the court record when you need a document for official use."
+  ],
+  "sections": [
+    {
+      "h": "How do you check Haldwani Family Court case status online?",
+      "p": [
+        "A person can check the status of a Family Court case at Haldwani on the Nainital district court website, nainital.dcourts.gov.in, which is part of the eCourts project. The case status page accepts a case number, case type, FIR number, party name, Act or advocate name. The eCourts Services app, for Android and iOS, offers the same search from a phone.",
+        "Haldwani falls in Nainital district, so a case filed there is searched through the Nainital district court pages. The services page of the Government of India describes the same route: choose the state and district, open that district's court website, then search."
+      ]
+    },
+    {
+      "h": "Which search option should you use?",
+      "p": [
+        "Use the case number and case type if you have your court papers. The case number is printed on the notice, the order sheet and the copy of the petition. Add the year of filing, because the same number repeats every year.",
+        "Use the party name if you have lost the number. Try the spelling used in the petition. A short name or a different spelling in the court record can return no result, so try another form before you decide the case is not listed.",
+        "Use the advocate name or the Act if the other options fail. A petition under the Hindu Marriage Act, 1955 or a maintenance claim under section 144 of the Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 can be searched under the Act. If a criminal case was filed alongside, such as one for domestic violence or a dowry offence, the FIR number is a further option."
+      ]
+    },
+    {
+      "h": "What else can you see on the same website?",
+      "p": [
+        "The court orders search works by case number, party name, court number or order date. This helps you read the last order without waiting for the next hearing.",
+        "The cause list is the day's hearing list for each court room. Checking it the evening before shows whether your matter is listed and in which court number.",
+        "The site also lists an SMS case-status option, e-filing, eTrue copy of orders and judgments, and ePay for court payments. The eTrue copy is the route for a certified copy of an order, which banks, offices and other courts may ask for."
+      ]
+    },
+    {
+      "h": "What are the limits of online status?",
+      "p": [
+        "The online status shows what the court has entered. A new order may take time to appear, so do not treat a missing entry as proof that nothing happened. For an urgent step, such as a payment date in a maintenance order, check the signed order itself.",
+        "Family cases are private matters between the parties. Search only your own case, and do not share your login or case details with strangers who offer to track a case for a fee."
+      ]
+    }
+  ],
+  "whatToDo": [
+    "Keep the case number, case type, year and the exact party names from your petition or notice in one place.",
+    "Search by case number first. If there is no result, try the party name with another spelling, then the advocate name.",
+    "Check the cause list the evening before each hearing, and read the latest order on the orders page.",
+    "For a certified copy, use the eTrue copy service on the court website. Take legal advice on your own facts if an order is unclear."
+  ],
+  "hi": {
+    "title": "हल्द्वानी फैमिली कोर्ट केस स्टेटस ऑनलाइन कैसे देखें",
+    "keyPoints": [
+      "नैनीताल जिला न्यायालय की वेबसाइट nainital.dcourts.gov.in पर केस नंबर, केस टाइप, पक्षकार का नाम समेत छह तरीकों से केस स्टेटस देखा जा सकता है।",
+      "एंड्रॉइड और आईओएस के लिए eCourts Services ऐप से फोन पर वही खोज हो सकती है।",
+      "इसी साइट पर आदेश, रोज़ की कॉज़ लिस्ट और एसएमएस से केस स्टेटस का विकल्प भी है।",
+      "ऑनलाइन स्टेटस सिर्फ जानकारी के लिए है। सरकारी काम के लिए ई-ट्रू कॉपी या अदालत का रिकॉर्ड लें।"
+    ],
+    "p": [
+      "हल्द्वानी नैनीताल जिले में आता है, इसलिए वहां फैमिली कोर्ट में दायर केस नैनीताल जिला न्यायालय की वेबसाइट से खोजा जाता है। केस नंबर और साल साथ रखें। नंबर न मिले तो याचिका में लिखे नाम की वर्तनी से खोजें। हर सुनवाई से पहले कॉज़ लिस्ट देखें।"
+    ]
+  },
+  "sources": [
+    {
+      "title": "District Court Nainital, eCourts services (case status, orders, cause list, eCourts Services app)",
+      "url": "https://nainital.dcourts.gov.in"
+    },
+    {
+      "title": "National Portal of India: Check online case status of district courts of India",
+      "url": "https://services.india.gov.in/service/detail/check-online-case-status-of-district-courts-of-india"
+    }
+  ]
+}
