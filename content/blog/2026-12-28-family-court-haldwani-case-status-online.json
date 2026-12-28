@@ -1,0 +1,72 @@
+{
+  "title": "How to Check Family Court Case Status in Haldwani",
+  "slug": "family-court-haldwani-case-status-online",
+  "published": "2026-12-28",
+  "area": 2,
+  "desc": "Check a Haldwani Family Court case status free on eCourts by CNR, case number or party name, and see the next hearing date before you travel.",
+  "keywords": ["haldwani family court case status", "family court case status online", "ecourts case status Nainital", "CNR number case status", "फैमिली कोर्ट केस स्टेटस हल्द्वानी"],
+  "why": "People with a divorce, maintenance or custody case often travel to the Haldwani court complex only to learn the next date, when the same detail is online.",
+  "keyPoints": [
+    "Case status for the Family Court at Haldwani can be checked free on the eCourts Services portal or the eCourts Services mobile app.",
+    "A search by CNR number (a 16-character case code) opens the full case history in one step.",
+    "Without a CNR number, you can search by case number and year, party name, FIR number or advocate name.",
+    "Each search needs the state, district and court complex to be selected first."
+  ],
+  "sections": [
+    {
+      "h": "How do I check Haldwani Family Court case status online?",
+      "p": [
+        "Case status for the Family Court at Haldwani, in Nainital district, Uttarakhand, can be checked free on the eCourts Services portal (services.ecourts.gov.in) or in the eCourts Services mobile app. Choose Uttarakhand as the state, Nainital as the district and the right court complex, then search by CNR number. The result shows the case's stage and its hearing history.",
+        "The app is published by the eCommittee of the Supreme Court of India. It is free and is available on the Google Play Store and the Apple App Store. It also shows cause lists, orders and judgments.",
+        "These details are public information. You do not need an account or an advocate to read the status of a case."
+      ]
+    },
+    {
+      "h": "What is a CNR number, and where do I find it?",
+      "p": [
+        "A CNR (Case Number Record) is a unique 16-character code given to each case on the eCourts system. It stays the same through the life of the case, so it is the quickest way to find it.",
+        "It is usually printed on the case filing receipt and on court orders. If you do not have it, search by another detail first. The case details screen then shows the CNR, and you can note it down.",
+        "A divorce petition, a maintenance application and a custody petition each get their own CNR. If you have more than one case, note each number separately."
+      ]
+    },
+    {
+      "h": "What if I do not have the CNR number?",
+      "p": [
+        "After choosing the state and district, you can search by case number and year, by filing number, by party name, by FIR number or by advocate name. The official guides also list searches by Act and case type.",
+        "Select the court complex before you press search. Enter the captcha shown on the screen. Then pick your case from the list of results to open its history.",
+        "A party name search can return many similar names. Add the year of filing to narrow it down, and check the petitioner and respondent names in the result before you rely on it."
+      ]
+    },
+    {
+      "h": "What does the case history show, and what are its limits?",
+      "p": [
+        "The case history page lists the petitioner and respondent with their advocates, the Acts involved, the hearing dates so far, interim orders, and final orders or judgments once passed. The app also lets you save a case under My Cases and view the day's cases.",
+        "To get automatic updates by email on the next date, orders and cause lists, the litigant or advocate must register an email address with the court concerned, as the app guide says.",
+        "Online status is for information. It can lag behind what happened in court that day. For the exact wording of an order, read the order itself and ask your advocate how it applies to your case."
+      ]
+    }
+  ],
+  "whatToDo": [
+    "Note the CNR number from your filing receipt or latest order, and keep it with your case papers.",
+    "Check the status a day before each hearing date, and again after it, to read any new order.",
+    "If you have no CNR number, search by case number and year, or by party name with the filing year.",
+    "Save the case under My Cases in the eCourts app, and ask the court or your advocate how to register an email address for updates."
+  ],
+  "hi": {
+    "title": "हल्द्वानी फैमिली कोर्ट केस का स्टेटस ऑनलाइन कैसे देखें",
+    "keyPoints": [
+      "हल्द्वानी फैमिली कोर्ट के केस का स्टेटस eCourts सर्विसेज पोर्टल या eCourts मोबाइल ऐप पर मुफ़्त देखा जा सकता है।",
+      "16 अक्षर के CNR नंबर से खोजने पर पूरा केस इतिहास एक ही बार में खुल जाता है।",
+      "CNR नंबर न हो तो केस नंबर और वर्ष, पक्षकार का नाम, FIR नंबर या वकील के नाम से खोज सकते हैं।",
+      "खोज से पहले राज्य, ज़िला और कोर्ट कॉम्प्लेक्स चुनना होता है।"
+    ],
+    "p": [
+      "अगली तारीख जानने के लिए कोर्ट जाना ज़रूरी नहीं है। CNR नंबर आमतौर पर केस दाखिल करने की रसीद और अदालत के आदेशों पर छपा होता है। हर तारीख से एक दिन पहले और बाद में स्टेटस देखना अच्छा रहता है। आदेश का सही मतलब समझने के लिए अपने वकील से पूछें।"
+    ]
+  },
+  "sources": [
+    {"title": "eCourts Services mobile app guide (eCommittee, Supreme Court of India)", "url": "https://orissahighcourt.nic.in/ecourts-mobile-app/eCourts_Services_Mobile_App_English.pdf"},
+    {"title": "Check online case status of district courts of India (National Portal of India)", "url": "https://services.india.gov.in/service/detail/check-online-case-status-of-district-courts-of-india"},
+    {"title": "eCourts Services portal", "url": "https://services.ecourts.gov.in/"}
+  ]
+}
