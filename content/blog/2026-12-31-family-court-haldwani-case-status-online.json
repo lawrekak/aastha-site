@@ -1,0 +1,71 @@
+{
+  "title": "How to Check Family Court Case Status in Haldwani",
+  "slug": "family-court-haldwani-case-status-online",
+  "published": "2026-12-31",
+  "area": 2,
+  "desc": "Check a Family Court case from Haldwani online on eCourts: use the 16-digit CNR number, case number or party name, and save the case.",
+  "keywords": ["haldwani family court case status", "family court case status Nainital", "CNR number case status", "eCourts case status Uttarakhand", "family court ka case status kaise dekhe"],
+  "why": "Many people with a divorce, maintenance or custody case in Haldwani do not know that the next date and orders can be seen online, so they depend on others for every update.",
+  "keyPoints": [
+    "A Family Court case from Haldwani can be searched on eCourts Services, on the website or in the mobile app, using the 16-digit CNR number.",
+    "Without the CNR number, search by case number, filing number or party name after choosing Uttarakhand, Nainital and the right court complex.",
+    "The case history shows the next hearing date, and interim and final orders are listed under their own headings.",
+    "Saving the case in the app's My Cases list saves you from searching again each time."
+  ],
+  "sections": [
+    {
+      "h": "How do I check a Family Court case status in Haldwani online?",
+      "p": [
+        "A Family Court case from Haldwani in the District Court of Nainital can be checked free of charge on the eCourts Services portal or in the eCourts Services mobile app. The quickest search uses the 16-digit CNR (Case Number Record) number. Enter it, tap search, and the case history opens with the next hearing date, the stage and any orders.",
+        "The CNR number is printed on the case papers and on the order sheet. If you have filed a matrimonial, maintenance or custody petition, ask for the CNR number at the time of filing and note it down.",
+        "No state or district needs to be selected for a CNR search, which is why it is the easiest route."
+      ]
+    },
+    {
+      "h": "What if I do not have the CNR number?",
+      "p": [
+        "Open Case Status and choose the state Uttarakhand and the district Nainital. The official guide to the app says these must be selected every time. Then select the court complex that hears your case. Check the name of the court on your case papers, because the list of complexes can differ from what people say in daily speech.",
+        "After that you can search in one of these ways. By case number: choose the case type, then enter the case number and year. By filing number: enter the filing number and year. By party name: choose petitioner or respondent, enter the name, pick the year, and choose pending, disposed or both.",
+        "Search by party name can show many cases with similar names. Match the case number, the other party and the filing year on your papers before you open one."
+      ]
+    },
+    {
+      "h": "What can I see in the case history?",
+      "p": [
+        "The case history lists the case type, the dates of earlier hearings, the next date and the present stage. Interim orders and final orders or judgments sit under their own headings, and you can open them from there.",
+        "The cause list is the court's list of cases for a day. In the app, choose State, District, Court complex and Court name, pick the date, and then choose Civil or Criminal. Use the search box to find your case in the list.",
+        "The status shown online is for information. The order sheet signed by the court is the record. If the portal and your papers differ, rely on the papers and have the difference checked with the court office."
+      ]
+    },
+    {
+      "h": "How do I keep track of the case without searching every time?",
+      "p": [
+        "Open the case in the app and tap Add cases at the top right. It is then saved in My Cases, where you can view cases by date or by district and refresh them together.",
+        "Registered litigants and advocates can also get emails about updates, next hearing dates, orders and cause lists, but the email address must be registered with the court. The eCourts SMS service gives the current status of a case from a CNR number, and works even without internet."
+      ]
+    }
+  ],
+  "whatToDo": [
+    "Write the CNR number, case number and filing year on one page and keep it with your case papers.",
+    "Search by CNR first. If that fails, use state Uttarakhand, district Nainital and the court complex named on your papers.",
+    "Check the next date online before every hearing, and compare it with the date written on your order sheet.",
+    "Save the case in My Cases, and register your email with the court if you want updates."
+  ],
+  "hi": {
+    "title": "हल्द्वानी फैमिली कोर्ट का केस स्टेटस ऑनलाइन कैसे देखें",
+    "keyPoints": [
+      "हल्द्वानी के फैमिली कोर्ट केस को eCourts Services की वेबसाइट या मोबाइल ऐप पर 16 अंकों के CNR नंबर से देखा जा सकता है।",
+      "CNR नंबर न हो तो उत्तराखंड, नैनीताल और सही कोर्ट कॉम्प्लेक्स चुनकर केस नंबर, फाइलिंग नंबर या पक्षकार के नाम से खोजें।",
+      "केस हिस्ट्री में अगली सुनवाई की तारीख दिखती है, और अंतरिम व अंतिम आदेश अलग शीर्षक में मिलते हैं।",
+      "ऐप की My Cases सूची में केस सेव करने से बार-बार खोजना नहीं पड़ता।"
+    ],
+    "p": [
+      "ऑनलाइन स्टेटस केवल जानकारी के लिए है। अदालत की हस्ताक्षरित आदेश पत्रिका ही असली रिकॉर्ड है। पोर्टल और कागज़ों में फर्क दिखे तो कागज़ों पर भरोसा करें और अदालत के कार्यालय से जांच करवाएं।"
+    ]
+  },
+  "sources": [
+    {"title": "eCourts Services Mobile App guide (hosted by the Orissa High Court)", "url": "https://orissahighcourt.nic.in/ecourts-mobile-app/eCourts_Services_Mobile_App_English.pdf"},
+    {"title": "District Court Nainital: case status, orders and cause list", "url": "https://nainital.dcourts.gov.in"},
+    {"title": "National Portal of India: check online case status of district courts", "url": "https://services.india.gov.in/service/detail/check-online-case-status-of-district-courts-of-india"}
+  ]
+}
