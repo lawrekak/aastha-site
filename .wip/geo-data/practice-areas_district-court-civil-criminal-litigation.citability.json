@@ -1,0 +1,109 @@
+{
+ "url": "https://advaasthavishwakarma.in/practice-areas/district-court-civil-criminal-litigation/",
+ "total_blocks_analyzed": 2,
+ "average_citability_score": 21.5,
+ "optimal_length_passages": 0,
+ "grade_distribution": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0,
+  "F": 2
+ },
+ "top_5_citable": [
+  {
+   "heading": "District Court practice",
+   "word_count": 82,
+   "total_score": 24,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 3,
+    "self_containment": 19,
+    "structural_readability": 2,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Civil and criminal litigation before the District Courts of Delhi and Nainital, including Section 138 NI Act and recovery matters. à¤à¤¼à¤¿à¤²à¤¾ à¤¨à¥à¤¯à¤¾à¤¯à¤¾à¤²à¤¯ à¤®à¥à¤ à¤µà¤à¤¾à¤²à¤¤:à¤à¥à¤ à¤¬à¤¾à¤à¤à¤¸ (à¤§à¤¾à¤°à¤¾ 138 à¤à¤¨à¤à¤ à¤à¤à¥à¤), à¤µà¤¸à¥à¤²à¥..."
+  },
+  {
+   "heading": "Typical matters",
+   "word_count": 43,
+   "total_score": 19,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 0,
+    "self_containment": 17,
+    "structural_readability": 2,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Section 138 Negotiable Instruments Act: cheque bounce complaints, defence and appealsRecovery suits and money recovery proceedingsCivil suits and commercial disputesCriminal complaints and defenceBail and anticipatory bailAppeals and revisionsExecution proceedingsProperty and..."
+  }
+ ],
+ "bottom_5_citable": [
+  {
+   "heading": "Typical matters",
+   "word_count": 43,
+   "total_score": 19,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 0,
+    "self_containment": 17,
+    "structural_readability": 2,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Section 138 Negotiable Instruments Act: cheque bounce complaints, defence and appealsRecovery suits and money recovery proceedingsCivil suits and commercial disputesCriminal complaints and defenceBail and anticipatory bailAppeals and revisionsExecution proceedingsProperty and..."
+  },
+  {
+   "heading": "District Court practice",
+   "word_count": 82,
+   "total_score": 24,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 3,
+    "self_containment": 19,
+    "structural_readability": 2,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Civil and criminal litigation before the District Courts of Delhi and Nainital, including Section 138 NI Act and recovery matters. à¤à¤¼à¤¿à¤²à¤¾ à¤¨à¥à¤¯à¤¾à¤¯à¤¾à¤²à¤¯ à¤®à¥à¤ à¤µà¤à¤¾à¤²à¤¤:à¤à¥à¤ à¤¬à¤¾à¤à¤à¤¸ (à¤§à¤¾à¤°à¤¾ 138 à¤à¤¨à¤à¤ à¤à¤à¥à¤), à¤µà¤¸à¥à¤²à¥..."
+  }
+ ],
+ "all_blocks": [
+  {
+   "heading": "District Court practice",
+   "word_count": 82,
+   "total_score": 24,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 3,
+    "self_containment": 19,
+    "structural_readability": 2,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Civil and criminal litigation before the District Courts of Delhi and Nainital, including Section 138 NI Act and recovery matters. à¤à¤¼à¤¿à¤²à¤¾ à¤¨à¥à¤¯à¤¾à¤¯à¤¾à¤²à¤¯ à¤®à¥à¤ à¤µà¤à¤¾à¤²à¤¤:à¤à¥à¤ à¤¬à¤¾à¤à¤à¤¸ (à¤§à¤¾à¤°à¤¾ 138 à¤à¤¨à¤à¤ à¤à¤à¥à¤), à¤µà¤¸à¥à¤²à¥..."
+  },
+  {
+   "heading": "Typical matters",
+   "word_count": 43,
+   "total_score": 19,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 0,
+    "self_containment": 17,
+    "structural_readability": 2,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Section 138 Negotiable Instruments Act: cheque bounce complaints, defence and appealsRecovery suits and money recovery proceedingsCivil suits and commercial disputesCriminal complaints and defenceBail and anticipatory bailAppeals and revisionsExecution proceedingsProperty and..."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "url": "https://advaasthavishwakarma.in/practice-areas/writ-petitions-public-authorities/",
+ "total_blocks_analyzed": 1,
+ "average_citability_score": 26,
+ "optimal_length_passages": 0,
+ "grade_distribution": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0,
+  "F": 1
+ },
+ "top_5_citable": [
+  {
+   "heading": "Constitutional and writ litigation",
+   "word_count": 89,
+   "total_score": 26,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 2,
+    "self_containment": 19,
+    "structural_readability": 5,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Petitions under Article 226 challenging action by the State and public authorities. à¤¸à¤à¤µà¥à¤§à¤¾à¤¨à¤¿à¤ à¤à¤µà¤ à¤°à¤¿à¤ à¤¯à¤¾à¤à¤¿à¤à¤¾à¤à¤:à¤¸à¤à¤µà¤¿à¤§à¤¾à¤¨ à¤à¥ à¤ à¤¨à¥à¤à¥à¤à¥à¤¦ 226 à¤à¥ à¤ à¤à¤¤à¤°à¥à¤à¤¤ à¤°à¤¾à¤à¥à¤¯ à¤à¤µà¤ à¤¸à¤°à¤à¤¾à¤°à¥ à¤ªà¥à¤°à¤¾à¤§à¤¿à¤à¤°à¤£à¥à¤ à¤à¥ à¤µà¤¿à¤°à¥à¤¦à¥à¤§ à¤°à¤¿à¤..."
+  }
+ ],
+ "bottom_5_citable": [
+  {
+   "heading": "Constitutional and writ litigation",
+   "word_count": 89,
+   "total_score": 26,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 2,
+    "self_containment": 19,
+    "structural_readability": 5,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Petitions under Article 226 challenging action by the State and public authorities. à¤¸à¤à¤µà¥à¤§à¤¾à¤¨à¤¿à¤ à¤à¤µà¤ à¤°à¤¿à¤ à¤¯à¤¾à¤à¤¿à¤à¤¾à¤à¤:à¤¸à¤à¤µà¤¿à¤§à¤¾à¤¨ à¤à¥ à¤ à¤¨à¥à¤à¥à¤à¥à¤¦ 226 à¤à¥ à¤ à¤à¤¤à¤°à¥à¤à¤¤ à¤°à¤¾à¤à¥à¤¯ à¤à¤µà¤ à¤¸à¤°à¤à¤¾à¤°à¥ à¤ªà¥à¤°à¤¾à¤§à¤¿à¤à¤°à¤£à¥à¤ à¤à¥ à¤µà¤¿à¤°à¥à¤¦à¥à¤§ à¤°à¤¿à¤..."
+  }
+ ],
+ "all_blocks": [
+  {
+   "heading": "Constitutional and writ litigation",
+   "word_count": 89,
+   "total_score": 26,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 2,
+    "self_containment": 19,
+    "structural_readability": 5,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Petitions under Article 226 challenging action by the State and public authorities. à¤¸à¤à¤µà¥à¤§à¤¾à¤¨à¤¿à¤ à¤à¤µà¤ à¤°à¤¿à¤ à¤¯à¤¾à¤à¤¿à¤à¤¾à¤à¤:à¤¸à¤à¤µà¤¿à¤§à¤¾à¤¨ à¤à¥ à¤ à¤¨à¥à¤à¥à¤à¥à¤¦ 226 à¤à¥ à¤ à¤à¤¤à¤°à¥à¤à¤¤ à¤°à¤¾à¤à¥à¤¯ à¤à¤µà¤ à¤¸à¤°à¤à¤¾à¤°à¥ à¤ªà¥à¤°à¤¾à¤§à¤¿à¤à¤°à¤£à¥à¤ à¤à¥ à¤µà¤¿à¤°à¥à¤¦à¥à¤§ à¤°à¤¿à¤..."
+  }
+ ]
+}

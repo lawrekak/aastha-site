@@ -1,0 +1,64 @@
+{
+ "url": "https://advaasthavishwakarma.in/about/",
+ "total_blocks_analyzed": 1,
+ "average_citability_score": 56,
+ "optimal_length_passages": 0,
+ "grade_distribution": {
+  "A": 0,
+  "B": 0,
+  "C": 1,
+  "D": 0,
+  "F": 0
+ },
+ "top_5_citable": [
+  {
+   "heading": "Aastha Vishwakarma, Advocate",
+   "word_count": 108,
+   "total_score": 56,
+   "grade": "C",
+   "label": "Moderate Citability",
+   "breakdown": {
+    "answer_block_quality": 30,
+    "self_containment": 19,
+    "structural_readability": 5,
+    "statistical_density": 2,
+    "uniqueness_signals": 0
+   },
+   "preview": "Aastha Vishwakarma is an advocate appearing before the High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, the NCLAT and the Central..."
+  }
+ ],
+ "bottom_5_citable": [
+  {
+   "heading": "Aastha Vishwakarma, Advocate",
+   "word_count": 108,
+   "total_score": 56,
+   "grade": "C",
+   "label": "Moderate Citability",
+   "breakdown": {
+    "answer_block_quality": 30,
+    "self_containment": 19,
+    "structural_readability": 5,
+    "statistical_density": 2,
+    "uniqueness_signals": 0
+   },
+   "preview": "Aastha Vishwakarma is an advocate appearing before the High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, the NCLAT and the Central..."
+  }
+ ],
+ "all_blocks": [
+  {
+   "heading": "Aastha Vishwakarma, Advocate",
+   "word_count": 108,
+   "total_score": 56,
+   "grade": "C",
+   "label": "Moderate Citability",
+   "breakdown": {
+    "answer_block_quality": 30,
+    "self_containment": 19,
+    "structural_readability": 5,
+    "statistical_density": 2,
+    "uniqueness_signals": 0
+   },
+   "preview": "Aastha Vishwakarma is an advocate appearing before the High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, the NCLAT and the Central..."
+  }
+ ]
+}

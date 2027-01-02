@@ -1,0 +1,425 @@
+{
+ "url": "https://advaasthavishwakarma.in/faq/",
+ "status_code": 200,
+ "redirect_chain": [],
+ "headers": {
+  "Date": "Tue, 01 Dec 2026 23:13:04 GMT",
+  "Content-Type": "text/html",
+  "Transfer-Encoding": "chunked",
+  "Connection": "keep-alive",
+  "CF-Cache-Status": "HIT",
+  "Cache-Control": "public, max-age=0, must-revalidate",
+  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "permissions-policy": "camera=(), microphone=(), geolocation=()",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "x-content-type-options": "nosniff",
+  "x-frame-options": "SAMEORIGIN",
+  "Server-Timing": "cfCacheStatus;desc=\"HIT\", cfEdge;dur=19,cfOrigin;dur=0,cfWorker;dur=9",
+  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=dnPGVYvtAcIG6%2Fa2%2BeMxu997xTUxAMlTvDJfrJNYohpJjNLLZyExwH%2Fj0hsjKCu7ltg2vGqN8FGUTqFOSWodUjDjajVR27OySletihXT3A8eWjrkA6YVO2WFZ6OAUQSM5GrOhrY0maAyYA%3D%3D\"}]}",
+  "Content-Encoding": "gzip",
+  "Server": "cloudflare",
+  "CF-RAY": "a635c7c40fd95191-SEA",
+  "alt-svc": "h3=\":443\"; ma=86400"
+ },
+ "meta_tags": {
+  "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
+  "description": "Answers on the courts she appears before, the office in Haldwani, cheque bounce procedure, checking case status online and Bar Council rules on websites.",
+  "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+  "author": "Aastha Vishwakarma",
+  "theme-color": "#1E3A8A",
+  "geo.region": "IN-UT",
+  "geo.placename": "Haldwani",
+  "og:type": "website",
+  "og:site_name": "Aastha Vishwakarma, Advocate",
+  "og:title": "FAQ | Aastha Vishwakarma, Advocate, Haldwani",
+  "og:description": "Answers on the courts she appears before, the office in Haldwani, cheque bounce procedure, checking case status online and Bar Council rules on websites.",
+  "og:url": "https://advaasthavishwakarma.in/faq/",
+  "og:image": "https://advaasthavishwakarma.in/assets/og.png",
+  "og:image:width": "1200",
+  "og:image:height": "630",
+  "og:locale": "en_IN",
+  "twitter:card": "summary_large_image"
+ },
+ "title": "FAQ | Aastha Vishwakarma, Advocate, Haldwani",
+ "description": "Answers on the courts she appears before, the office in Haldwani, cheque bounce procedure, checking case status online and Bar Council rules on websites.",
+ "canonical": "https://advaasthavishwakarma.in/faq/",
+ "h1_tags": [
+  "Frequently asked questions"
+ ],
+ "heading_structure": [
+  {
+   "level": 1,
+   "text": "Frequently asked questions"
+  },
+  {
+   "level": 2,
+   "text": "Pages"
+  },
+  {
+   "level": 2,
+   "text": "Blog"
+  },
+  {
+   "level": 2,
+   "text": "Contact"
+  }
+ ],
+ "word_count": 331,
+ "internal_links": [
+  {
+   "url": "https://advaasthavishwakarma.in/faq/#main",
+   "text": "Skip to content"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/about/",
+   "text": "About"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/practice-areas/",
+   "text": "Practice"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/guides/",
+   "text": "Guides"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/blog/",
+   "text": "Blog"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/faq/",
+   "text": "FAQ"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/contact/",
+   "text": "Contact"
+  },
+  {
+   "url": "https://advaasthavishwakarma.in/hi/faq/",
+   "text": "à¤¹à¤¿à¤¨à¥à¤¦à¥"
+  }
+ ],
+ "external_links": [],
+ "images": [],
+ "structured_data": [
+  {
+   "@type": "WebSite",
+   "@id": "https://advaasthavishwakarma.in/#website",
+   "url": "https://advaasthavishwakarma.in/",
+   "name": "Aastha Vishwakarma, Advocate",
+   "inLanguage": [
+    "en-IN",
+    "hi-IN"
+   ],
+   "publisher": {
+    "@id": "https://advaasthavishwakarma.in/#firm"
+   }
+  },
+  {
+   "@type": [
+    "LegalService",
+    "LocalBusiness"
+   ],
+   "@id": "https://advaasthavishwakarma.in/#firm",
+   "name": "Vishwakarma, Kumar & Jain Law Offices",
+   "url": "https://advaasthavishwakarma.in/",
+   "telephone": "+91-8802029468",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "B-8, Vaishali Colony, Bhotia Parao",
+    "addressLocality": "Haldwani",
+    "addressRegion": "Uttarakhand",
+    "postalCode": "263139",
+    "addressCountry": "IN"
+   },
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=Vishwakarma%2C%20Kumar%20%26%20Jain%20Law%20Offices%2C%20B-8%20Vaishali%20Colony%2C%20Bhotia%20Parao%2C%20Haldwani",
+   "image": "https://advaasthavishwakarma.in/assets/og.png",
+   "logo": "https://advaasthavishwakarma.in/assets/icon-512.png",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "09:00",
+     "closes": "17:00"
+    }
+   ],
+   "areaServed": [
+    {
+     "@type": "Place",
+     "name": "Haldwani"
+    },
+    {
+     "@type": "Place",
+     "name": "Nainital"
+    },
+    {
+     "@type": "Place",
+     "name": "Kathgodam"
+    },
+    {
+     "@type": "Place",
+     "name": "Lalkuan"
+    },
+    {
+     "@type": "Place",
+     "name": "Ramnagar"
+    },
+    {
+     "@type": "Place",
+     "name": "Rudrapur"
+    },
+    {
+     "@type": "Place",
+     "name": "Kashipur"
+    },
+    {
+     "@type": "Place",
+     "name": "Almora"
+    },
+    {
+     "@type": "Place",
+     "name": "Pithoragarh"
+    },
+    {
+     "@type": "Place",
+     "name": "Bageshwar"
+    },
+    {
+     "@type": "Place",
+     "name": "Champawat"
+    },
+    {
+     "@type": "Place",
+     "name": "Uttarakhand"
+    },
+    {
+     "@type": "Place",
+     "name": "New Delhi"
+    }
+   ],
+   "knowsLanguage": [
+    "hi",
+    "en"
+   ],
+   "employee": {
+    "@id": "https://advaasthavishwakarma.in/#aastha"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://advaasthavishwakarma.in/#aastha",
+   "name": "Aastha Vishwakarma",
+   "alternateName": "à¤à¤¸à¥à¤¥à¤¾ à¤µà¤¿à¤¶à¥à¤µà¤à¤°à¥à¤®à¤¾",
+   "jobTitle": "Advocate",
+   "url": "https://advaasthavishwakarma.in/about/",
+   "image": "https://advaasthavishwakarma.in/assets/og.png",
+   "worksFor": {
+    "@id": "https://advaasthavishwakarma.in/#firm"
+   },
+   "telephone": "+91-8802029468",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "B-8, Vaishali Colony, Bhotia Parao",
+    "addressLocality": "Haldwani",
+    "addressRegion": "Uttarakhand",
+    "postalCode": "263139",
+    "addressCountry": "IN"
+   },
+   "knowsLanguage": [
+    "hi",
+    "en"
+   ],
+   "knowsAbout": [
+    "Education and service law",
+    "District Court practice",
+    "Matrimonial and family disputes",
+    "Constitutional and writ litigation",
+    "Criminal appeals and white-collar defence",
+    "Property and land",
+    "Insolvency (IBC)",
+    "Tribunal practice",
+    "Divorce and matrimonial law",
+    "Maintenance",
+    "Child custody and guardianship",
+    "Domestic violence law",
+    "Article 226 writ petitions",
+    "Prevention of Corruption Act",
+    "Insolvency and Bankruptcy Code",
+    "High Court of Uttarakhand practice"
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/in/aastha-vishwakarma-5b145016b/",
+    "https://www.google.com/search?kgmid=/g/11zxxc4ysy"
+   ],
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Bachelor of Laws (LL.B.): Faculty of Law, Campus Law Centre, University of Delhi",
+     "credentialCategory": "degree"
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Enrolment as an advocate, Bar Council of Uttarakhand",
+     "credentialCategory": "licence",
+     "dateCreated": "2018",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Bar Council of Uttarakhand",
+      "url": "https://www.barcouncilofuttarakhand.org/"
+     }
+    }
+   ],
+   "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Campus Law Centre, Faculty of Law, University of Delhi",
+    "parentOrganization": {
+     "@type": "CollegeOrUniversity",
+     "name": "University of Delhi"
+    }
+   },
+   "memberOf": {
+    "@type": "Organization",
+    "name": "Bar Council of Uttarakhand",
+    "url": "https://www.barcouncilofuttarakhand.org/"
+   },
+   "hasOccupation": {
+    "@type": "Occupation",
+    "name": "Advocate",
+    "occupationalCategory": {
+     "@type": "CategoryCode",
+     "codeValue": "2611",
+     "name": "Lawyers",
+     "inCodeSet": "ISCO-08"
+    },
+    "occupationLocation": {
+     "@type": "State",
+     "name": "Uttarakhand"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://advaasthavishwakarma.in/faq/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://advaasthavishwakarma.in/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "FAQ",
+     "item": "https://advaasthavishwakarma.in/faq/"
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://advaasthavishwakarma.in/faq/#webpage",
+   "url": "https://advaasthavishwakarma.in/faq/",
+   "name": "FAQ | Aastha Vishwakarma, Advocate, Haldwani",
+   "description": "Answers on the courts she appears before, the office in Haldwani, cheque bounce procedure, checking case status online and Bar Council rules on websites.",
+   "inLanguage": "en-IN",
+   "isPartOf": {
+    "@id": "https://advaasthavishwakarma.in/#website"
+   },
+   "about": {
+    "@id": "https://advaasthavishwakarma.in/#firm"
+   },
+   "dateModified": "2026-09-26",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://advaasthavishwakarma.in/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://advaasthavishwakarma.in/faq/#breadcrumb"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://advaasthavishwakarma.in/faq/#faq",
+   "mainEntityOfPage": {
+    "@id": "https://advaasthavishwakarma.in/faq/#webpage"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which courts do you appear before?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The High Court of Uttarakhand at Nainital, the Delhi High Court, the District Courts of Delhi and Nainital, the NCLAT, the Central Administrative Tribunal and the Supreme Court."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I do if a cheque given to me has bounced?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Under Section 138 of the Negotiable Instruments Act, send a written demand notice to the person who issued the cheque within 30 days of receiving the bank's return memo. If they do not pay within 15 days of receiving the notice, a complaint can be filed in the District Court within the following month. Keep the cheque, the return memo and proof that the notice was sent."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which court hears divorce, maintenance and custody matters?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In Nainital district, divorce and matrimonial petitions under the Hindu Marriage Act, maintenance claims and custody matters are heard by the Family Court at Haldwani; in Delhi, by the Family Court of each district. Applications under the Protection of Women from Domestic Violence Act, 2005 are filed before the Magistrate."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is the office?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Vishwakarma, Kumar & Jain Law Offices, B-8, Vaishali Colony, Bhotia Parao, Haldwani, Uttarakhand 263139. Office hours are 9 AM to 5 PM. Phone: +91 88020 29468."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does this site not list fees, past cases or client reviews?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Under Rule 36 of the Bar Council of India Rules, advocates may not advertise or solicit work. This website therefore gives only factual professional information: name, enrolment, the courts she appears before, areas of practice and office contact details."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which languages are used?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hindi and English."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I check the status of my case at the Uttarakhand High Court?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Case status can be searched on the eCourts High Court services portal by case type, number and year, by party name or by advocate name. The daily cause list and orders are on the High Court's own website."
+     }
+    }
+   ]
+  }
+ ],
+ "has_ssr_content": true,
+ "security_headers": {
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "Content-Security-Policy": null,
+  "X-Frame-Options": "SAMEORIGIN",
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=()"
+ },
+ "errors": []
+}

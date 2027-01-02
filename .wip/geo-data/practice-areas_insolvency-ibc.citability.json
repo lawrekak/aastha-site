@@ -1,0 +1,64 @@
+{
+ "url": "https://advaasthavishwakarma.in/practice-areas/insolvency-ibc/",
+ "total_blocks_analyzed": 1,
+ "average_citability_score": 30,
+ "optimal_length_passages": 0,
+ "grade_distribution": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 0,
+  "F": 1
+ },
+ "top_5_citable": [
+  {
+   "heading": "Insolvency (IBC)",
+   "word_count": 75,
+   "total_score": 30,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 5,
+    "self_containment": 17,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Appeals before the National Company Law Appellate Tribunal. à¤¦à¤¿à¤µà¤¾à¤²à¤¾ à¤à¤µà¤ à¤¶à¥à¤§à¤¨ à¤ à¤à¥à¤·à¤®à¤¤à¤¾ (à¤à¤à¤¬à¥à¤¸à¥):à¤¦à¤¿à¤µà¤¾à¤²à¤¾ à¤à¤µà¤ à¤¶à¥à¤§à¤¨ à¤ à¤à¥à¤·à¤®à¤¤à¤¾ à¤¸à¤à¤¹à¤¿à¤¤à¤¾ à¤à¥ à¤ à¤à¤¤à¤°à¥à¤à¤¤ à¤°à¤¾à¤·à¥à¤à¥à¤°à¥à¤¯ à¤à¤à¤ªà¤¨à¥ à¤µà¤¿à¤§à¤¿ à¤ à¤ªà¥à¤²à¥à¤¯ à¤ à¤§à¤¿à¤à¤°à¤£ (à¤à¤¨à¤¸à¥à¤à¤²à¤à¤à¥)..."
+  }
+ ],
+ "bottom_5_citable": [
+  {
+   "heading": "Insolvency (IBC)",
+   "word_count": 75,
+   "total_score": 30,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 5,
+    "self_containment": 17,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Appeals before the National Company Law Appellate Tribunal. à¤¦à¤¿à¤µà¤¾à¤²à¤¾ à¤à¤µà¤ à¤¶à¥à¤§à¤¨ à¤ à¤à¥à¤·à¤®à¤¤à¤¾ (à¤à¤à¤¬à¥à¤¸à¥):à¤¦à¤¿à¤µà¤¾à¤²à¤¾ à¤à¤µà¤ à¤¶à¥à¤§à¤¨ à¤ à¤à¥à¤·à¤®à¤¤à¤¾ à¤¸à¤à¤¹à¤¿à¤¤à¤¾ à¤à¥ à¤ à¤à¤¤à¤°à¥à¤à¤¤ à¤°à¤¾à¤·à¥à¤à¥à¤°à¥à¤¯ à¤à¤à¤ªà¤¨à¥ à¤µà¤¿à¤§à¤¿ à¤ à¤ªà¥à¤²à¥à¤¯ à¤ à¤§à¤¿à¤à¤°à¤£ (à¤à¤¨à¤¸à¥à¤à¤²à¤à¤à¥)..."
+  }
+ ],
+ "all_blocks": [
+  {
+   "heading": "Insolvency (IBC)",
+   "word_count": 75,
+   "total_score": 30,
+   "grade": "F",
+   "label": "Poor Citability",
+   "breakdown": {
+    "answer_block_quality": 5,
+    "self_containment": 17,
+    "structural_readability": 8,
+    "statistical_density": 0,
+    "uniqueness_signals": 0
+   },
+   "preview": "Appeals before the National Company Law Appellate Tribunal. à¤¦à¤¿à¤µà¤¾à¤²à¤¾ à¤à¤µà¤ à¤¶à¥à¤§à¤¨ à¤ à¤à¥à¤·à¤®à¤¤à¤¾ (à¤à¤à¤¬à¥à¤¸à¥):à¤¦à¤¿à¤µà¤¾à¤²à¤¾ à¤à¤µà¤ à¤¶à¥à¤§à¤¨ à¤ à¤à¥à¤·à¤®à¤¤à¤¾ à¤¸à¤à¤¹à¤¿à¤¤à¤¾ à¤à¥ à¤ à¤à¤¤à¤°à¥à¤à¤¤ à¤°à¤¾à¤·à¥à¤à¥à¤°à¥à¤¯ à¤à¤à¤ªà¤¨à¥ à¤µà¤¿à¤§à¤¿ à¤ à¤ªà¥à¤²à¥à¤¯ à¤ à¤§à¤¿à¤à¤°à¤£ (à¤à¤¨à¤¸à¥à¤à¤²à¤à¤à¥)..."
+  }
+ ]
+}
